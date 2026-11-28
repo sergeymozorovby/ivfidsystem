@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--
+         Customize this policy to fit your own app's needs. For more guidance, see:
+         https://github.com/apache/cordova-plugin-whitelist/blob/master/README.md#content-security-policy
+         Some notes:
+         * gap: is required only on iOS (when using UIWebView) and is needed for JS->native communication
+         * https://ssl.gstatic.com is required only on Android and is needed for TalkBack to function properly
+         * Disables use of inline scripts in order to mitigate risk of XSS vulnerabilities. To change this:
+         * Enable inline JS: add 'unsafe-inline' to default-src
+         -->
+
+                                    
+                                    <title>Tüpbebex</title>
+                                    <meta charset="utf-8">
+                                        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=0">
+                                            <!--  android için ios da kapat -->
+                                             <meta http-equiv="Content-Security-Policy" content="default-src * 'unsafe-inline' 'unsafe-eval' data: gap:">
+                                             
+                                                <meta name="apple-mobile-web-app-capable" content="yes">
+                                                    <meta name="apple-mobile-web-app-status-bar-style" content="white">
+
+                                    
+                                    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+                                    <link rel="apple-touch-icon" href="/img/icon.png"/>
+                                    <link rel="apple-touch-icon" sizes="72x72" href="/img/icon-76.png"/>
+                                    <link rel="apple-touch-icon" sizes="114x114" href="/img/icon@2x.png"/> 
+                                    <link rel="stylesheet" href="js/datetimepicker/bootstrap-datetimepicker.min.css"/>
+                                    <link rel="stylesheet" href="css/app.css"/>
+                                    <link href="css/icomoon.css" rel="stylesheet"/>
+                                    <link href="css/font-awesome/css/font-awesome.css" type="text/css" rel="stylesheet"/>
+                                    
+                                    <link href="css/bootstrap.css" rel="stylesheet"/> 
+                                    <link href="css/modalboxgaleri.css" rel="stylesheet"/>
+                                    
+                                    <script type="text/javascript" src="js/jquery.min.js"></script>
+                                    <script type="text/javascript" src="js/datetimepicker/moment_tr.js"></script>
+                                    
+                                    
+                                    <script type="text/javascript" src="js/datetimepicker/bootstrap-datetimepicker.min.js"></script>
+                                    <script type="text/javascript" src="js/datepicker/js/bootstrap-datepicker.js"></script>
+                                    
+                                    <script type="text/javascript" src="js/datepicker/locales/bootstrap-datepicker.tr.min.js"></script>
+                                    
+                                    <script type="text/javascript" src="js/bootstrap.js"></script>
+                                    <script type="text/javascript" src="js/bootstrap-checkbox-1.4.0/bootstrap-checkbox.js"></script>
+                                    <script type="text/javascript" src="js/modalboxgaleri.js"></script>
+                                    
+                                    <script type="text/javascript" src="js/datetimepicker/bootstrap-datepicker_tr.js"></script>		
+                                    
+                                    <link rel="stylesheet" href="js/datetimepicker/datepicker.css"/>  
+                                    <link href="js/uploads/css/fileinput.css" media="all" rel="stylesheet" type="text/css" /> 
+                                    <script src="js/uploads/js/fileinput.js" type="text/javascript"></script>
+                                    <script src="js/uploads/js/fileinput_locale_tr.js" type="text/javascript"></script>
+                                    
+                                    <style>
+                                        @-ms-viewport { width: 100vw ; zoom: 100% ; }
+                                        @viewport { width: 100vw ; zoom: 100% ; }
+                                        @-ms-viewport { user-zoom: fixed ; }
+                                        @viewport { user-zoom: fixed ; }
+                                        </style> 
+									 
+                                    <script src="js/fullcalendar-2.9.1/lang/tr.js"></script> 
+                                    <script src="js/fullcalendar-2.9.1/fullcalendar.js"></script>
+                                    <link href="js/fullcalendar-2.9.1/fullcalendar.css" rel="stylesheet"/>
+                                    <link href="js/fullcalendar-2.9.1/fullcalendar.print.css" rel="stylesheet" media="print"/>
+                                    <script src="js/fullcalendar-2.9.1/lib/moment.min.js"></script>
+                                    <style type="text/css">
+                                        #script-warning {
+                                            display: none;
+                                            background: #eee;
+                                            border-bottom: 1px solid #ddd;
+                                            padding: 0 10px;
+                                            line-height: 40px;
+                                            text-align: center;
+                                            font-weight: bold;
+                                            font-size: 12px;
+                                            color: red;
+                                        } 
+                                    #loading {
+                                        display: none;
+                                        position: absolute;
+                                        top: 10px;
+                                        right: 10px;
+                                    } 
+                                    #calendar {
+                                        /*
+                                         max-width: 900px;
+                                         */	
+                                        margin: 40px auto;
+                                        padding: 0 10px; 
+                                        font-size: 14px;
+                                    }
+                                    
+                                        </style>
+                                    
+                                    <link rel="stylesheet" id="framework_style1" href="lib/framework7/css/framework7.material.css">
+                                        <link rel="stylesheet" id="framework_style2" href="lib/framework7/css/framework7.material.colors.css">
+                                            <link rel="stylesheet" id="framework_style3" href="lib/framework7/css/gebex.css"> 
+                                                
+                                                
+                                                <link rel="stylesheet" href="css/style.css">
+    </head>
+    
+    <body>
+        <div class="statusbar-overlay"></div>
+        <div class="panel-overlay"></div>
+        <div class="panel panel-left panel-cover">
+            <div class="view navbar-fixed">
+                <div class="pages">
+                    <div data-page="panel-left" class="page">
+                        <div class="navbar">
+                            <div class="navbar-inner">
+                                <div class="center">Tüpbebex</div>
+                            </div>
+                        </div>
+                        <div class="page-content" id="doktor_left_menu" style="display:none;">
+                            <div class="content-block">
+                                <p id="sol_menu_doktor_adi"></p>
+                            </div>
+                           
+                            
+                            <div class="list-block">
+                                <ul>
+                                    <li>
+                                        <a href="#" onClick="mesajlar(localStorage.getItem('personelno')); div_cagir('#hasta_arama_sayfasi');"  class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-users fa-2x" style="color:#2196f3"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Hasta Arama</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" onClick="div_cagir('#hasta_ekle_form');" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-user-plus fa-2x" style="color:#1EBFFF"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Hasta Kayıt</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" onClick="div_cagir('#doktor_randevular'); calendar_getir();" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-calendar fa-2x"style="color:#709DFF" ></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Randevular</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="#" onClick="mesajlar();" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-pencil fa-2x" style="color:#45bee0"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Mesajlar</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" onClick="div_cagir('#doktor_login_panel');" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-gear fa-2x" style="color:#aaa"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Ayarlar</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="#" onClick="chooseLogout() ;" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-sign-out fa-2x" style="color:#e23b3b"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Çıkış</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul> 
+                            </div>
+                            
+                            
+                            
+                            <div class="content-block">
+                                <p><img src="img/footer_logo.png"></p>
+                                    </div>
+                        </div>
+                        <div class="page-content" id="hasta_left_menu" style="display:none;">
+                            <div class="content-block">
+                                <p id="sol_menu_hasta_adi_soyadi"></p>
+                                <p id="sol_menu_hasta_adi_telefonu"></p>
+                            </div>
+                            <div class="content-block-title">Menü</div>
+                            <div class="list-block">
+                                <ul>
+                                    <li>
+                                        <a href="#" onClick="hasta_detayi_ana_menuyu_goster()"  class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-home fa-2x" style="color:#F278D9"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Ana Sayfa</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" onClick="div_cagir('#hasta_bilgisi_detay'); dr_hasta_detay_div_goster_gizle('#hasta_detayi_genel_menu');" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-female fa-2x" style="color:#99237f"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Siz</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" onClick="div_cagir('#hasta_bilgisi_detay'); dr_hasta_detay_div_goster_gizle('#hasta_detay_bebek_menu_div');" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-child fa-2x"style="color:#a37a9a" ></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Bebeğiniz</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="#" onClick="div_cagir('#hasta_mesaj_gonder');" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-pencil fa-2x" style="color:#45bee0"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Mesaj Gönder</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="#" onClick="chooseLogout() ;" class="close-panel">
+                                            <div class="item-content">
+                                                <div class="item-media"><i class="fa fa-sign-out fa-2x" style="color:#e23b3b"></i> </div>
+                                                <div class="item-inner">
+                                                    <div class="item-title">Çıkış</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul> 
+                            </div>
+                            
+                            
+                            
+                            <div class="content-block">
+                                <p><img src="img/footer_logo.png"></p>
+                                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="panel panel-right panel-reveal">
+            <div class="view view-right">
+                <div class="pages navbar-fixed">
+                    <div data-page="panel-right1" class="page">
+                        <div class="navbar">
+                            <div class="navbar-inner">
+                                <div class="center">Right Panel</div>
+                            </div>
+                        </div>
+                        <div class="page-content">
+                            <div class="content-block">
+                                <p>This is a right side panel. You can close it by clicking outsite or on this link: <a href="#" class="close-panel">close me</a>. You can put here anything, even another isolated view, try it: </p>
+                            </div>
+                            <div class="list-block">
+                                <ul>
+                                    <li>
+                                        <a href="panel-right2.html" class="item-link">
+                                            <div class="item-content">
+                                                <div class="item-inner">
+                                                    <div class="item-title">Right panel page 2</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="panel-right3.html" class="item-link">
+                                            <div class="item-content">
+                                                <div class="item-inner">
+                                                    <div class="item-title">Right panel page 3</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>		
+        <div class="view view-main" data-page="index">
+            <div class="pages navbar-fixed">
+                <div class="page page-on-center" data-page="index">
+                    <div class="navbar">
+                        <div id="navbar_veli" class="navbar-inner">
+                            <div class="left">
+                                <a class="back link icon-only"><i class="icon icon-back"></i></a>
+                            </div>
+                            <div class="center">Tüpbebex</div>
+                            <div class="right">
+                                <a href="#" class="open-panel link icon-only"><i class="icon icon-bars"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="page-content hide-bars-on-scroll">
+                        <!--
+                         <div class="content-block-title">Welcome To Framework7</div>
+                         <div class="content-block"><a href="about.html" class="button button-raised">About Framework7</a></div>
+                         <div class="content-block-title">Framework7 Kitchen Sink</div>
+                         -->
+                        <!-- LOADING  -->
+                        <div class="loading" align="center">
+                            <div class="circle"></div>
+                            <div class="circle1"></div>
+                        </div>
+                        <div class="loading2" align="center" style="display:none">
+                            <div class="circle"></div>
+                            <div class="circle1"></div>
+                        </div>
+                        
+                        <div id="login_menu" data-role="page" data-title="Login Menü" style="padding-top:200px;display:none;">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-100" style="text-align: center;">
+                                        
+                                        <div class="form-group">
+                                            <button type="button" id="hasta_button_giris" class="btn btn-success" style="width:150px;">HASTA</button>
+                                        </div>
+                                        <div class="form-group">
+                                            
+                                            <button type="button" id="doktor_button_giris" class="btn btn-success" style="width:150px;">DOKTOR</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="clear"></div>
+                        </div>
+                        <div id="hasta_login_panel" data-role="page" data-title="Hasta Login" style="display:none;padding-top:200px;">
+                            <div class="container-fluid"> 
+                                <div class="col-100">
+                                    <h3>MERKEZ SEÇİMİ</h3>
+                                </div>
+                                <div id="merkez_secimi_satir" class="col-100"></div> 
+                            </div>
+                        </div>
+                        <div id="hasta_login_kod_gonder" data-role="page" data-title="Hasta Kod Gönder" style="display:none;padding-top:100px;">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-100">
+                                        <!--<div class="content-block-title">Kayıt</div>-->
+                                        <div class="card">
+                                            <div class="card-content"> 
+                                                <div class="card-content-inner"><p align="center">Kayıt için girdiğiniz telefon numarasına sms ile onay kodu gönderilecektir. Bir sonraki ekranda bu onay kodunu girerek kayıt olabileceksiniz!</p> </div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="form-group">							
+                                            <input type="number" pattern="[0-9]*"  name="hasta_giris_telno" id="hasta_giris_telno" class="form-control" placeholder="Telefon No Giriniz"/>
+                                            <input id="hasta_giris_url" type="hidden" name="hasta_giris_url" value="">
+                                                </div> 
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="form-group"> 
+                                            <button type="button" id="hasta_button_kod_gonder" class="btn btn-block btn-success">KOD GÖNDER</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="ilac_kullanim_detay" data-role="page" data-title="İlaç Kullanım Detayı" style="display:none;padding-top:10px;">
+                            <div class="col-100"></div>
+                        </div>
+                        <div id="hasta_mesaj_gonder" data-role="page" data-title="Mesaj Gönder" style="display:none;padding-top:10px;">
+                            <form enctype="multipart/form-data" id="mesaj_gonder_form" onsubmit="return mesaj_gonder();">
+                                <input type="hidden" name="p" id="mesaj_gonder_p" value="">
+                                    <input type="hidden" name="h" id="mesaj_gonder_h"  value="">
+                                        <input type="hidden" id="d1" name="d1" value="">
+                                            <input type="hidden" id="d2" name="d2" value="">
+                                                <input type="hidden" id="d3" name="d3" value="">
+                                                    <input type="hidden" id="d4" name="d4" value="">
+                                                        <input type="hidden" id="d5" name="d5" value=""> 
+                                                            <div class="container-fluid">
+                                                                <div class="row">
+                                                                    <div class="col-100">
+                                                                        <h3>MESAJ GÖNDER</h3>
+                                                                    </div>
+                                                                    <div class="col-100">
+                                                                        <div class="col-100">
+                                                                            <div class="form-group">							
+                                                                                <input type="text" name="k" id="mesaj_konusu" class="form-control" placeholder="Mesaj Konusu Giriniz"/>
+                                                                            </div> 
+                                                                        </div>
+                                                                        
+                                                                        <div class="col-100">
+                                                                            <div class="form-group">							
+                                                                                <textarea name="m" id="mesaj_detayi" class="textarea" placeholder="Mesajınızı Buraya Giriniz" style="width:100%;"></textarea>
+                                                                            </div> 
+                                                                        </div>
+                                                                        <div class="col-100">
+                                                                            <div class="form-group">	 
+                                                                                <image src="" name="d1_image" id="d1_image" height="100" style="padding:10px; display:none">
+                                                                                    <image src="" name="d2_image" id="d2_image" height="100" style="padding:10px;display:none">
+                                                                                        
+                                                                                        <image src="" name="d3_image" id="d3_image" height="100" style="padding:10px;display:none">
+                                                                                            <image src="" name="d4_image" id="d4_image" height="100" style="padding:10px;display:none">
+                                                                                                <image src="" name="d5_image" id="d5_image" height="100" style="padding:10px;display:none">
+                                                                                                    
+                                                                                                    
+                                                                                                    <br><br><button type="button" id="d1_kamera" class="btn  btn-info pull-left">RESİM EKLE</button>
+                                                                                                    <button type="button" id="d1_sil" class="btn  btn-danger pull-right" style="visibility:hidden">RESİMLERİ TEMİZLE</button>
+                                                                                                    <br><br>
+                                                                                                    </div>
+                                                                        </div> 
+                                                                        <div class="col-100">
+                                                                            <div class="form-group">
+                                                                                <button type="submit" id="mesaj_gonder_btn" class="btn btn-block btn-success">GÖNDER</button>
+                                                                            </div> 
+                                                                        </div> 
+                                                                    </div> 
+                                                                </div>
+                                                            </div>
+                                                            </form>
+                        </div>	
+                        <div id="hasta_detayi_tekme_sayaci" style="display:none;" class="uygulamalar" data-role="page" data-title="Tekme Sayacı">
+                            <div class="container-fluid">
+                                <div class="col-100">
+                                    <table style="width:200px;margin-top:10px;" align="center">
+                                        <tr>
+                                            <td style="text-align:center;padding-bottom:30px;"><img src="img/tekme_sayaci.png" alt="" title=""/></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="pull-left" id="tekme-sayaci-eksi-button" style="width:56px;">
+                                                    <img src="img/bt-eksi.png" alt="" title=""/>
+                                                </div>
+                                                
+                                                <div class="pull-left" style="margin-left: 7px;margin-top: 10px">
+                                                    <input type="number" pattern="[0-9]*" id="tekme_sayaci_count" style="" value="0">
+                                                        </div>
+                                                <input type="hidden" name="hasta_id" id="hasta_id" value="0"/>
+                                                <div class="pull-right" id="tekme-sayaci-arti-button" style="width:56px;">
+                                                    <img src="img/bt-arti.png" alt="" title=""/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center" style="padding-top:44px;padding-bottom:28px;">
+                                                <button type="button" id="hasta_tekme_sayaci_gonder" class="btn btn-block btn-success">KAYDET</button> 
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <div id="clear"></div>
+                                </div>
+                            </div> 
+                        </div>
+                        <div id="hasta_detayi_kilo_sayaci" style="display:none;" class="uygulamalar" data-role="page" data-title="Kilo Sayacı">
+                            <div class="container-fluid">
+                                <div class="col-100 uygulamalar_back">
+                                    <table style="width:200px;margin-top:10px;" align="center">
+                                        <tr>
+                                            <td style="text-align:center;padding-bottom:30px;"><img src="img/ic-kilo.png" alt="" title=""/></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="pull-left" id="kilo-sayaci-eksi-button" style="width:56px;">
+                                                    <img src="img/bt-eksi.png" alt="" title=""/>
+                                                </div> 
+                                                
+                                                <div class="pull-left" style="margin-left: 7px;margin-top: 10px">
+                                                    <input type="number" pattern="[0-9]*" id="kilo_sayaci_count" value="50">
+                                                        </div> 
+                                                <div class="pull-right" id="kilo-sayaci-arti-button" style="width:56px;">
+                                                    <img src="img/bt-arti.png" alt="" title=""/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center" style="padding-top:44px;padding-bottom:28px;">
+                                                <button type="button" id="kilo_sayaci_gonder" class="btn btn-block btn-success">KAYDET</button> 
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <div id="clear"></div>
+                                </div>
+                                <div class="col-100" style="margin-top: 10px;clear:both;display:none;">
+                                    <div class="pull-left" id="son_kilo_bes_btn">
+                                        <button type="button" id="kilo_sayaci_son_bes" class="btn btn-block btn-warning" onclick="kilo_datasi_getir(5)">Son 5</button>
+                                    </div>
+                                    <div class="pull-right" id="tum_kilo_btn">
+                                        <button type="button" id="kilo_sayaci_tumu" class="btn btn-block btn-danger" onclick="kilo_datasi_getir('hepsi');">TÜMÜ</button>
+                                    </div>
+                                </div>
+                                <div id="kilo_bilgisi" class="col-100" style="clear:both;"> 
+                                </div>
+                            </div> 
+                        </div>
+                        <div id="hasta_detayi_tansiyon_sayaci" style="display:none;" class="uygulamalar" data-role="page" data-title="Tansiyon Sayacı">
+                            <div class="container-fluid">
+                                <div class="col-100 uygulamalar_back">
+                                    <table style="width:250px;margin-top:10px;" align="center">
+                                        <tr>
+                                            <td style="text-align:center;padding-bottom:30px;"><img src="img/ic-tansiyon.png" alt="" title=""/></td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center" class="tansiyon_input">
+                                                <table class="table">
+                                                    <tr>
+                                                        <td><input type="number" pattern="[0-9]*" id="tb" value="12"></td>
+                                                        <td>,</td>
+                                                        <td><input type="number" pattern="[0-9]*" id="tk" value="9"></td>
+                                                    </tr>
+                                                </table> 
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center" style="padding-bottom: 28px; padding-top: 10px;">
+                                                <button type="button" id="tansiyon_sayaci_gonder" class="btn btn-block btn-success">KAYDET</button> 
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <div id="clear"></div>
+                                </div>
+                                <div class="col-100" style="margin-top: 10px;clear:both;display:none;">
+                                    <div class="pull-left" id="son_kilo_bes_btn">
+                                        <button type="button" id="tansiyon_sayaci_son_bes" class="btn btn-block btn-warning" onclick="tansiyon_datasi_getir(5)">Son 5</button>
+                                    </div>
+                                    <div class="pull-right" id="tum_kilo_btn">
+                                        <button type="button" id="kilo_sayaci_tumu" class="btn btn-block btn-danger" onclick="tansiyon_datasi_getir('hepsi');">TÜMÜ</button>
+                                    </div>
+                                </div>
+                                <div id="tansiyon_bilgisi" class="col-100" style="clear:both;"></div>
+                            </div> 
+                        </div>
+                        <div id="hasta_login_kodu_dogrula" data-role="page" data-title="Hasta Login Kod Doğrula" style="display:none;padding-top:100px;">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-100">
+                                        <h3>TELEFON ONAYI</h3>
+                                        <div class="card">
+                                            <div class="card-content"> 
+                                                <div class="card-content-inner"><p align="center">Lütfen telefonunuza gelen sms kodunu buraya giriniz! Sms kodu gelmediyse yada telefon numaranız yanlış girildiyse iptal e basarak tekrar deneyiniz!</p> </div>
+                                            </div>
+                                        </div>
+                                        
+                                        
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="form-group">
+                                            <input type="number" pattern="[0-9]*"  name="hasta_sms_code" id="hasta_sms_code" class="form-control" placeholder="Kodu Giriniz"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="form-group">
+                                            <button type="button" id="hasta_button_kodu_dogrula" class="btn btn-block btn-success">GÖNDER</button>
+                                        </div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="form-group">
+                                            <button type="button" id="hasta_button_kodu_iptal" class="btn btn-block btn-success">İPTAL</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="doktor_login_panel" data-role="page" data-title="Doktor Login" style="display:none;padding-top:50px;">
+                            <div class="container-fluid">
+                                <div class="col-sm-1">
+                                    <button style=" margin-bottom: 10px; margin-top: 20px; display:none;" type="button" class="btn btn-xs btn-default" onclick="div_cagir('#hasta_arama_sayfasi');"><i class="fa fa-arrow-circle-o-left"></i> Geri</button>
+                                </div>
+                                <div class="col-sm-11">
+                                </div>
+                                
+                                <div class="col-100">
+                                    <div class="form-group">
+                                        <input type="text" name="dr_user_name" id="dr_user_name" class="form-control" placeholder="Kullanıcı Adı"/>
+                                    </div>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group">
+                                        <input type="password" name="dr_user_pass" id="dr_user_pass" class="form-control" placeholder="Parola"/>
+                                    </div>
+                                </div>
+                                <div class="col-100" style="text-align:left;">
+                                    <div class="form-group">
+                                        <div class="col-100">
+                                            
+                                            <label style="float: left; padding-left: 0px; text-align: left; padding-top: 10px; padding-right: 5px;">
+                                                http://
+                                            </label>
+                                            <div style="float:left;">
+                                                <input type="text" name="dr_user_servis" id="dr_user_servis" class="form-control" placeholder="Servis Adresi"/>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                    <br><br>
+                                    <div class="form-group">
+                                        <div class="col-100">
+                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox" name="dr_user_gebelik_bilgisi" id="dr_user_gebelik_bilgisi" value="1"/> Gebelik Bilgisini Göster
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-100">
+                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox" name="dr_user_deneme_detay_bilgisi" id="dr_user_deneme_detay_bilgisi" value="1"/> Deneme Detaylarını Göster
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-100">
+                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox" name="dr_user_hasta_ozeti" id="dr_user_hasta_ozeti" value="1"/> Hasta Özetini Göster
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-100">
+                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox" name="dr_user_randevulari_goster" id="dr_user_randevulari_goster" value="1"/> Randevularını Göster
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group" id="dr_user_gelen_arama_kayit_kontrol_form">
+                                        <div class="col-100">
+                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox" name="dr_user_gelen_arama_kayit_kontrol" id="dr_user_gelen_arama_kayit_kontrol" value="1"/> Gelen Aramalarda Kayıt Kontrol Et
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group"  id="dr_user_giden_arama_kayit_kontrol_form">
+                                        <div class="col-100">
+                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox" name="dr_user_giden_arama_kayit_kontrol" id="dr_user_giden_arama_kayit_kontrol" value="1"/> Giden Aramalarda Kayıt Kontrol Et
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group">
+                                        <button type="button" id="doktor_button_kayit" class="btn btn-block btn-success">KAYDET</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="clear"></div>
+                        </div>
+                        <div id="hasta_arama_sayfasi" data-role="page" data-title="Hasta Arama Sayfası" style="display:none;" >
+                            <div class="container-fluid" style="padding-top:15px;">
+                                <div class="col-100">
+                                    
+                                    <div class="pull-right mesajlar_icon" onclick="mesajlar();" style="display:none;">
+                                        
+                                        <img src="img/mesajlar.png" alt="Mesajlar" title="Mesajlar" style="width:50px;height:50px;position:relative;"/>
+                                        <!--<div class="button green">
+                                         <div class="icon">
+                                         <span class="fa fa-envelope" style="font-size:15px;margin-top:5px;"></span>
+                                         </div>
+                                         </div>-->
+                                        <span class="badge bg-red" id="mesaj_count" style="right: 50px ! important; top: 16px ! important; position: relative;padding:2px 6px;font-size: 12px;">0</span>
+                                    </div>
+                                    
+                                    <div class="pull-right hasta_ekle_icon" onclick="div_cagir('#hasta_ekle_form');">
+                                        <img src="img/hasta_ekle.png" alt="Hasta Ekle" title="Hasta Ekle" style="width:50px;height:50px;"/>
+                                    </div>
+                                    
+                                    
+                                </div>
+                                <div id="clear"></div>
+                                <div class="col-100">
+                                    <h3>&nbsp;<!--HASTA ARAMA--></h3>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group" style="position:relative">
+                                        <input type="number" pattern="[0-9]*" name="dr_hasta_ara_tel_no" id="dr_hasta_ara_tel_no" class="form-control" placeholder="Tel No"/> 
+										<span id="temizle_span" style="position: absolute; top:0px; right: 0px;z-index:9999;color:#999;" onclick="inbox_temizle('#dr_hasta_ara_tel_no');">
+											<i class="fa fa-times" style="font-size: 28px;"></i> 
+										</span>
+                                        <!--t göndereceğiz sadece direkt hasta detayı açılacak...-->
+                                    </div>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group" style="width:50%;margin-left:auto;margin-right:auto;">
+                                        <button type="button" id="dr_tel_no_ara" class="btn btn-block btn-success">ARA</button>
+                                    </div>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group" style="position:relative">
+                                        <input type="text" name="dr_hasta_ara_isim" id="dr_hasta_ara_isim" class="form-control" placeholder="İsim"/>
+										<span id="temizle_span" style="position: absolute; top:0px; right: 0px;z-index:9999;color:#999;" onclick="inbox_temizle('#dr_hasta_ara_isim');">
+											<i class="fa fa-times" style="font-size: 28px;"></i> 
+										</span>
+                                    </div>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group" style="position:relative">
+                                        <input type="text" name="dr_hasta_ara_soyisim" id="dr_hasta_ara_soyisim" class="form-control" placeholder="Soyisim"/>
+										<span id="temizle_span" style="position: absolute; top:0px; right: 0px;z-index:9999;color:#999;" onclick="inbox_temizle('#dr_hasta_ara_soyisim');">
+											<i class="fa fa-times" style="font-size: 28px;"></i> 
+										</span>
+                                    </div>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group" style="width:50%;margin-left:auto;margin-right:auto;">
+                                        <button type="button" id="dr_ad_soyad_gore_ara" class="btn btn-block btn-success">ARA</button>
+                                    </div>
+                                </div>
+                                <div class="col-100">
+                                    <div class="form-group" style="width:50%;margin-left:auto;margin-right:auto;">
+                                        <button type="button" id="dr_randevu_liste_btn" class="btn btn-block btn-success">RANDEVULAR</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="hasta_arama_sonuc" data-role="page" data-title="Hasta Arama Sonuçları" style="display:none;" >
+                            <div class="container-fluid">
+                                <div id="hasta_arama_sonuc_ic" class=""></div>
+                            </div>
+                            <div id="clear"></div>
+                        </div>
+                        <div id="hasta_bilgisi_detay" data-role="page" data-title="Hasta Arama Sonuçları" style="display:none;" >
+                            <div class="container-fluid">
+                                <div id="hasta_detay_ic" class="col-100"></div>
+                            </div>
+                            <div id="clear"></div>
+                        </div>
+                        <div id="doktor_randevular" data-role="page" data-title="Randevular" style="display:none;" >
+							<style id='renk_applet'> 
+									 
+							</style>
+							<!-- <div class="calendar-progressbar-load-hide"><p style="height:2px"></p></div> -->
+							<div id="ajanda_istatistik" class="right"></div>
+							<div id="clear"></div>
+                            <div id="calendar" style="position:relative;"></div>
+								<a href="#" onclick="doktor_ajanda_suz_ac();" class="floating-button color-pink"><i class="icon icon-plus"></i></a>
+                            <!--<div id="doktor_calendar_icon" onclick="doktor_ajanda_suz_ac();"><img src="img/calendar-icon.png" alt="" title=""/></div>-->
+                            <button data-target="#myModalAjandaSuz" data-toggle="modal" class="btn btn-info btn-lg" type="button"style="display:none;" id="myModalAjandaSuzBtn"></button>
+                            
+                        </div>
+                        <div id="hasta_randevu_ver" data-role="page" data-title="Hasta Arama Sonuçları" style="display:none;" >
+                            <form onsubmit="return dr_randevu_ver();" id="randevu_ver_form" name="randevu_ver_form">
+                                <div class="container-fluid">
+                                    <div class="col-100" style="padding-bottom:20px;">
+                                        <div class="row randevu_ver_title" style="text-align:center;">
+                                            
+                                            <div class="col-sm-12">
+                                                <h3 style="color:#5cb85c;">RANDEVU VER</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="row" style="padding-bottom:20px;">
+                                            <div class="col-30">
+                                                <label for="hastaadi">HASTA ADI SOYADI:</label>
+                                            </div>
+                                            <div class="col-70">
+                                                <span id="dr_randevu_hasta_adi"></span>
+                                                <input type="hidden" id="dr_randevu_hasta_id" name="dr_randevu_hasta_id" value=""/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="row" style="padding-bottom:10px;">
+                                            <div class="col-30">
+                                                <label for="hastaadi">MUAYENE TİPİ:</label>
+                                            </div>
+                                            <div class="col-70">
+                                                <div class="selectbox_label">
+                                                    <select name="dr_randevu_muayene_tipi" id="muayene_tipi" class="selectbox" style="width:100%;">
+                                                        <option value="muayene">Muayene</option>
+                                                        <option value="kanverme">Kanverme</option>
+                                                        <option value="spermiogram">Spermiogram</option>
+                                                        <option value="iui">İui</option>
+                                                        <option value="transfer">Transfer</option>
+                                                        <option value="opu">Opu</option>
+                                                        <option value="cerrahi">Cerrahi</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="row" style="padding-bottom:10px; border-bottom:1px solid #ccc;"></div>
+                                    </div>
+                                    
+                                    <div class="col-100">
+                                        <div class="row"  style="padding-bottom:10px;padding-top:10px;">
+                                            
+                                            <div class="col-30">
+                                                <label for="randevu_tarihi">RANDEVU TARİHİ:</label>
+                                            </div>
+                                            <div class="col-70">
+                                                <input type="date" name="dr_randevu_tarihi" id="dr_randevu_tarihi" class="form-control" placeholder="" />
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="row" style="padding-bottom:10px;border-bottom:2px solid #ccc;"></div>
+                                    </div>
+                                    
+                                    <div class="col-100">
+                                        <div class="row"  style="padding-bottom:10px;">
+                                            
+                                            <div class="col-30">
+                                                <label for="muayene_tipi">UYGUN SAATLER:</label>
+                                            </div>
+                                            <div class="col-70">
+                                                <div class="selectbox_label" style="width: 89px;">
+                                                    <select name="dr_randevu_uygun_saatler" id="dr_randevu_uygun_saatler"  class="selectbox"> </select>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="row" style="border-bottom:3px solid #ccc;"></div>
+                                    </div>
+                                    
+                                    <div id="muayene_tipleri" class="col-100 row">
+                                        <table id="muayenetbl" class="table">
+                                            <tr>
+                                                <td colspan="4" class="randevu_ver_title">
+                                                    <h3>MUAYENE TİPİ</h3>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="muayene_tipi_ilk" id="muayene_tipi_ilk" class="checkbox" value="İLK"/></td>
+                                                <td> İLK</td>
+                                                <td style="width:16px;"><input type="checkbox" name="muayene_tipi_tekrar_gelme" id="muayene_tipi_tekrar_gelme" class="checkbox" value="TEKRAR GELME"></td>
+                                                <td>TEKRAR GELME</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="muayene_tipi_takip" id="muayene_tipi_takip" class="checkbox" value="TAKİP"></td>
+                                                <td> TAKİP</td>
+                                                <td style="width:16px;"><input type="checkbox" name="muayene_tipi_gebe" id="muayene_tipi_gebe"  class="checkbox" value="GEBE"></td>
+                                                <td>GEBE</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="muayene_tipi_jnkl" id="muayene_tipi_jnkl" class="checkbox" value="JNKL"></td>
+                                                <td> JNKL</td>
+                                                <td style="width:16px;"><input type="checkbox" name="muayene_tipi_diger" id="muayene_tipi_diger" class="checkbox" value="DİĞER"></td>
+                                                <td>DİĞER</td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <table id="spermiogramtbl" class="table">
+                                            <tr>
+                                                <td colspan="4" class="randevu_ver_title">
+                                                    <h3>İŞLEM TİPİ</h3>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="spermiog_tipi_iui" id="spermiog_tipi_iui" class="checkbox" value="IUI"/></td>
+                                                <td> IUI</td>
+                                                <td style="width:16px;"><input type="checkbox" name="spermiog_tipi_sprg" id="spermiog_tipi_sprg" class="checkbox" value="SPRG"></td>
+                                                <td>SPRG</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="spermiog_tipi_freeze" id="spermiog_tipi_freeze" class="checkbox" value="FREEZE"></td>
+                                                <td> FREEZE</td>
+                                                <td style="width:16px;"><input type="checkbox" name="spermiog_tipi_opu" id="spermiog_tipi_opu"  class="checkbox" value="OPU"></td>
+                                                <td>OPU</td>
+                                            </tr>
+                                            
+                                        </table>
+                                        
+                                        <table id="transfertbl" class="table">
+                                            <tr>
+                                                <td colspan="4" class="randevu_ver_title">
+                                                    <h3>TRANSFER TİPİ</h3>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="transfer_tipi_IUI" id="transfer_tipi_IUI" class="checkbox" value="ET"/></td>
+                                                <td> IUI</td>
+                                                <td style="width:16px;"><input type="checkbox" name="transfer_tipi_ett" id="transfer_tipi_ett" class="checkbox" value="ET?"></td>
+                                                <td>ET?</td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="transfer_tipi_det" id="transfer_tipi_det" class="checkbox" value="DET"></td>
+                                                <td> DET</td>
+                                                <td style="width:16px;"><input type="checkbox" name="transfer_tipi_dett" id="transfer_tipi_dett"  class="checkbox" value="DET?"></td>
+                                                <td>DET?</td> 
+                                            </tr>
+                                            <tr>
+                                                <td colspan="4" class="randevu_ver_title">
+                                                    <h3>ANASTEZİ</h3> 
+                                                </td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="transfer_tipi_gaa" id="transfer_tipi_gaa" class="checkbox" value="GAA"></td>
+                                                <td> GAA</td>
+                                                <td style="width:16px;">&nbsp;</td>
+                                                <td>&nbsp;</td> 
+                                            </tr>
+                                        </table> 
+                                        
+                                        
+                                        <table id="cerrahitbl" class="table">
+                                            <tr>
+                                                <td colspan="4" class="randevu_ver_title">
+                                                    <h3>CERRAHİ TİPİ</h3> 
+                                                </td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_lcopy" id="cerrahi_tipi_lcopy" class="checkbox" value="LCOPY"/></td>
+                                                <td> LCOPY</td>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_konilazasyon" id="cerrahi_tipi_konilazasyon" class="checkbox" value="KONİLAZASYON"></td>
+                                                <td>KONİLAZASYON</td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_hcopy" id="cerrahi_tipi_takip" class="checkbox" value="HCOPY"></td>
+                                                <td> HCOPY</td>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_tese" id="cerrahi_tipi_tese"  class="checkbox" value="TESE"></td>
+                                                <td>TESE</td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_pc" id="cerrahi_tipi_pc" class="checkbox" value="PC"></td>
+                                                <td> PC</td>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_dett" id="cerrahi_tipi_dett" class="checkbox" value="DET?"></td>
+                                                <td>DET?</td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_serklaj" id="cerrahi_tipi_serklaj" class="checkbox" value="SERKLAJ"></td>
+                                                <td> SERKLAJ</td>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_amnysntz" id="cerrahi_tipi_amnysntz" class="checkbox" value="AMNYSNTZ"></td>
+                                                <td>AMNYSNTZ</td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_kist_aspr" id="cerrahi_tipi_kist_aspr" class="checkbox" value="KİST ASPR."></td>
+                                                <td> KİST ASPR.</td>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_prsntz" id="cerrahi_tipi_prsntz" class="checkbox" value="PRSNTZ"></td>
+                                                <td>PRSNTZ</td> 
+                                            </tr>
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_gaa_muayene" id="cerrahi_tipi_gaa_muayene" class="checkbox" value="GAA MUAYENE"></td>
+                                                <td> GAA MUAYENE</td>
+                                                <td style="width:16px;"><input type="checkbox" name="cerrahi_tipi_dc" id="cerrahi_tipi_dc" class="checkbox" value="DC"></td>
+                                                <td>DC</td> 
+                                            </tr>
+                                        </table> 
+                                        
+                                        <table id="oputbl" class="table"> 
+                                            <tr>
+                                                <td style="width:16px;"><input type="checkbox" name="opu_tipi_imsi" id="opu_tipi_imsi" class="checkbox" value="IMSI"/></td>
+                                                <td> IMSI</td>
+                                                <td style="width:16px;"><input type="checkbox" name="opu_tipi_pgd" id="opu_tipi_pgd" class="checkbox" value="PGD"></td>
+                                                <td>PGD</td> 
+                                            </tr>
+                                            <tr>
+                                                <td colspan="4">
+                                                    <table id="opu_doktor_seyi" style="width:100%;">
+                                                        <tr>
+                                                            <td style="font-weight:600;">FOLLİKÜL OPU</td>
+                                                            <td style="padding-bottom:5px;">
+                                                                <input type="text" name="follikul_opu" id="follikul_opu" value=""/>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="font-weight:600;">TESE DOKTOR</td>
+                                                            <td style="padding-bottom:5px;">
+                                                                <div class="selectbox_label">
+                                                                    <select name="tese_doktor" id="tese_doktor" class="selectbox" style="width:100%;">
+                                                                        <option value="">Doktor Seçiniz</option>
+                                                                        
+                                                                    </select>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td> 
+                                            </tr>
+                                            
+                                        </table> 
+                                    </div>
+                                    <div class="col-100" style="padding-bottom:5px;">
+                                        <div class="row" style="border-bottom:1px solid #ccc;"></div>
+                                    </div>
+                                    <div class="col-100">
+                                        <div class="form-group">
+                                            <textarea name="dr_randevu_notu" id="dr_randevu_notu" class="textarea" placeholder="Randevu Notunu Buraya Giriniz" style="width:100%;"></textarea>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-100">
+                                        <div class="form-group" style="text-align: center;">
+                                            <button type="submit" id="doktor_randevu_ver_btn" class="btn btn-success" style="width:150px;">TAMAM</button>
+                                        </div>
+                                    </div>
+                                    <div id="clear"></div>
+                                    </form>
+                        </div>
+                    </div>
+                    <div id="doktor_saat_kapama" data-role="page" data-title="Doktor Saat Kapama" style="display:none;">
+                        <form enctype="multipart/form-data" id="doktor_saat_kapama_form" onsubmit="">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-100">
+                                        <h3>SAAT KAPAMA</h3>
+                                    </div>
+                                </div>
+                                
+                                <div class="row ">
+                                    <div class="col-100" style="padding-bottom:10px;padding-top:10px;">
+                                        <div class="form-group">
+                                            <div class="col-sm-2" style="padding-top: 10px;">	
+                                                <label for="baslangic_tarihi">BAŞLANGIÇ TARİHİ:</label>
+                                            </div>
+                                            <div class="col-sm-4">	
+                                                <input type="date" name="t1" id="dr_baslangic_tarihi" class="form-control" placeholder=""/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row ">
+                                    <div class="col-100" style="padding-bottom:10px;padding-top:10px;">
+                                        <div class="form-group">
+                                            <div class="col-sm-2" style="padding-top: 10px;">	
+                                                <label for="baslangic_tarihi">BAŞLANGIÇ SAATİ:</label>
+                                            </div>
+                                            <div class="col-sm-4">	
+                                                <input type="time" name="s1" id="dr_baslangic_saati" class="form-control" placeholder=""/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row ">
+                                    <div class="col-100" style="padding-bottom:10px;padding-top:10px;">
+                                        <div class="form-group">
+                                            <div class="col-sm-2" style="padding-top: 10px;">	
+                                                <label for="baslangic_tarihi">BİTİŞ TARİHİ:</label>
+                                            </div>
+                                            <div class="col-sm-4">	
+                                                <input type="date" name="t2" id="dr_bitis_tarihi" class="form-control" placeholder=""/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row ">
+                                    <div class="col-100" style="padding-bottom:10px;padding-top:10px;">
+                                        <div class="form-group">
+                                            <div class="col-sm-2" style="padding-top: 10px;">	
+                                                <label for="baslangic_tarihi">BİTİŞ SAATİ:</label>
+                                            </div>
+                                            <div class="col-sm-4">	
+                                                <input type="time" name="s2" id="dr_bitis_saati" class="form-control" placeholder=""/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row ">
+                                    <div class="col-100" style="padding-bottom:10px;padding-top:10px;">
+                                        <div class="form-group">
+                                            <textarea name="kn" id="dr_saat_kapama_notu" class="textarea" placeholder="Notunuzu Buraya Giriniz" style="width:100%;"></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-100">
+                                    <div class="form-group" style="text-align: center;">
+                                        <button type="button" id="doktor_saat_kapa_btn" class="btn btn-success" style="width:150px;" onclick="doktor_saat_kapama_post();";>TAMAM</button>
+                                    </div>
+                                </div>
+                                <div id="clear"></div>
+                            </div>
+                        </form>
+                    </div>
+                    <div id="doktor_mesaj_listesi" data-role="page" data-title="Mesajlar" style="display:none;">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col-100" style="border-bottom:solid 1px #000;padding-top:15px;padding-bottom:20px;">
+                                    <h3>MESAJLAR</h3>
+                                </div>
+                                <div id="clear"></div>
+                                <div id="mesajlar_satir" style="width:100%;">
+                                    
+                                </div>							
+                            </div>
+                        </div>
+                    </div>
+                    <div id="doktor_mesaj_detayi" data-role="page" data-title="MESAJ DETAYLARI" style="display:none;">
+                        <div class="container-fluid"> 
+                            <div class="col-100" style="border-bottom:solid 1px #000;padding-top:15px;padding-bottom:20px;">
+                                <h3>MESAJ DETAYLARI</h3>
+                            </div>
+                            <div id="clear"></div>
+                            <div id="mesaj_content"></div>	 
+                        </div>
+                    </div>
+                    <div id="hasta_ekle_form" data-role="page" date-title="Hasta Ekle" style="display:none;">
+                        <form enctype="multipart/form-data" id="hasta_kayit_form">
+                            <div class="list-block inputs-list">
+                                <ul>
+                                    <li>
+                                        <div class="item-content">
+                                            <div class="item-media"><i class="icon icon-form-name"></i></div>
+                                            <div class="item-inner"> 
+                                                <div class="item-title floating-label">Hastanın Adı</div>
+                                                <div class="item-input">
+                                                    <input type="text" name="a" id="hasta_adi" class="form-control" placeholder=""/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="item-content">
+                                            <div class="item-media"><i class="icon icon-form-name"></i></div>
+                                            <div class="item-inner"> 
+                                                <div class="item-title floating-label">Hastanın Soyadı</div>
+                                                <div class="item-input">
+                                                    <input type="text" name="s" id="hasta_soyadi" class="form-control" placeholder=""/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    
+                                    <li>
+                                        <div class="item-content">
+                                            <div class="item-media"><i class="icon icon-form-gender"></i></div>
+                                            <div class="item-inner"> 
+                                                <div class="item-title floating-label">Hastanın Cinsiyeti</div>
+                                                <div class="item-input">
+                                                    <select id="hasta_cinsiyeti" name="c">
+                                                        <option value="0">Kadın</option>
+                                                        <option value="1">Erkek</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    
+                                    <li>
+                                        <div class="item-content">
+                                            <div class="item-media"><i class="icon icon-form-tel"></i></div>
+                                            <div class="item-inner"> 
+                                                <div class="item-title floating-label">Hastanın Cep Telefonu</div>
+                                                <div class="item-input">
+                                                    <input type="tel" name="t" id="hasta_ceptel" class="form-control" placeholder=""/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="align-top">
+                                        <div class="item-content">
+                                            <div class="item-media"><i class="icon icon-form-comment"></i></div>
+                                            <div class="item-inner"> 
+                                                <div class="item-title floating-label">Notunuz Varsa Buraya Giriniz</div>
+                                                <div class="item-input">
+                                                    <textarea class="resizable" placeholder="" ></textarea>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-100" style="text-align: center;"> 
+                                <div class="form-group">
+                                    <button type="button" id="hasta_button_kayit" class="btn btn-success" onclick="hasta_kaydet_post();">KAYDET</button>
+                                </div>
+                            </div>
+                            
+                        </form> 
+                    </div>
+                    
+                    <div id="clear"></div>
+                    <!-- Modal -->
+                    <div id="myModal" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            
+                            <!-- Modal content-->
+                            <div class="modal-content">
+                                <div class="modal-body">
+                                    
+                                </div>
+                                <div class="modal-footer">
+                                    <div class="pull-left">
+                                        <button id="mesaj_detay_goster_btn" type="button" class="btn btn-info" data-dismiss="modal" onclick="div_cagir('#doktor_mesaj_detayi');">Detaylar</button>
+                                    </div>
+                                    <div class="pull-right">
+                                        <button type="button" class="btn btn-info" data-dismiss="modal">TAMAM</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="myModalMsg" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            
+                            <!-- Modal content-->
+                            <div class="modal-content">
+                                <div class="modal-body">
+                                    
+                                </div>
+                                <div class="modal-footer">
+                                    <div class="pull-left">
+                                        <button id="mesaj_detay_goster_btn" type="button" class="btn btn-info" data-dismiss="modal" onclick="div_cagir('#doktor_mesaj_detayi');">Detaylar</button>
+                                    </div>
+                                    <div class="pull-right">
+                                        <button type="button" class="btn btn-info" data-dismiss="modal">TAMAM</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <input type="hidden" name="okunana_mesaj_id" id="okunana_mesaj_id" value=""/>
+                        </div>
+                    </div>
+                    <div class="gmodal fade" id="image-gallery" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+                        <div class="gmodal-dialog">
+                            <div class="gmodal-content">
+                                <div class="gmodal-header">
+                                    <button type="button" class="close" data-dismiss="gmodal"><span aria-hidden="true">×</span><span class="sr-only">Kapat</span></button>
+                                    <h4 class="gmodal-title" id="image-gallery-title"></h4>
+                                </div>
+                                <div class="gmodal-body">
+                                    <img id="image-gallery-image" class="img-responsive" src="">
+                                        </div>
+                                <div class="gmodal-footer" style="display:none">
+                                    <div class="pull-left">
+                                        <div class="col-md-2">
+                                            <button type="button" class="btn btn-primary" id="show-previous-image">Geri</button>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-8 text-justify" id="image-gallery-caption">
+                                        
+                                    </div>
+                                    <div class="pull-right">
+                                        <div class="col-md-2">
+                                            <button type="button" id="show-next-image" class="btn btn-default">İleri</button>
+                                        </div>
+                                    </div>
+                                    <div id="clear"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="myModalAjanda" class="modal fade" role="dialog">
+                        <div class="modal-dialog"> 
+                            <!-- Modal content-->
+                            <div class="modal-content">
+                                <!--
+                                 <div class="modal-header">
+                                 
+                                 <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                 
+                                 <h4 class="modal-title">Modal Header</h4>
+                                 </div>
+                                 -->
+                                <div class="modal-body" id="randevu_detayi"> </div> 
+                                <div class="modal-footer">
+                                    <div class="pull-left">
+                                        <button id="randevu_hasta_detayi_btn"  type="button" class="btn btn-info" data-dismiss="modal" onclick="">Hasta Detayı</button>
+                                        <a id="randevu_tel_ara_btn" href="tel:" type="button" class="btn btn-warning external">Ara</a>
+                                    </div>
+                                    <div class="pull-right">
+                                        <button id="randevu_hasta_detayi_kapat" type="button" class="btn btn-danger" data-dismiss="modal" onclick="">KAPAT</button>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            <input type="hidden" name="okunana_mesaj_id" id="okunana_mesaj_id" value=""/>
+                        </div>
+                    </div>
+                    <div id="myModalAjandaSuz" class="modal fade" role="dialog">
+                        <div class="modal-dialog"> 
+                            <!-- Modal content-->
+                            <div class="modal-content"> 
+                                <div class="modal-header">
+                                    
+                                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                    
+                                    <h3 class="modal-title">Yapmak İstediğiniz İşlemi Seçin!</h3>
+                                </div>
+                                
+                                <div class="modal-body" id="ajanda_secenekleri"> 
+                                    <div class="row">
+                                        
+                                        <div class="list-block">
+                                            <ul>
+                                                <li><a data-target="#myModalAjandaSuzmeSecenekleri" data-toggle="modal" data-dismiss="modal">
+                                                    <label class="label-radio item-content">
+                                                        <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele" data-dismiss="modal"/>
+                                                        <div class="item-media"><i class="icon icon-form-radio"></i></div>
+                                                        <div class="item-inner">
+                                                            <div class="item-title">Randevu Filtrele</div>
+                                                        </div>
+                                                    </label></a>
+                                                </li>
+                                                <li>
+                                                    <label onclick="div_cagir('#hasta_arama_sayfasi')" class="label-radio item-content" data-dismiss="modal">
+                                                        <input type="radio" value="1" id="randevu_ver" name="randevu_ver" data-dismiss="modal"/>
+                                                        <div class="item-media"><i class="icon icon-form-radio"></i></div>
+                                                        <div class="item-inner">
+                                                            <div class="item-title">Randevu Ver</div>
+                                                        </div>
+                                                    </label>
+                                                </li>
+                                                <li>
+                                                    <label onclick="div_cagir('#doktor_saat_kapama')" class="label-radio item-content" data-dismiss="modal">
+                                                        <input data-dismiss="modal" type="radio" value="1" id="saat_kapama" name="saat_kapama" />
+                                                        <div class="item-media"><i class="icon icon-form-radio" ></i></div>
+                                                        <div class="item-inner">
+                                                            <div class="item-title">Saat Kapama</div>
+                                                        </div>
+                                                    </label>
+                                                </li>
+                                                <li>
+                                                    <label onclick="calendar_getir('tumu')" class="label-radio item-content" data-dismiss="modal">
+                                                        <input data-dismiss="modal" type="radio" value="1" id="randevulari_filtrele_tumu" name="randevulari_filtrele_tumu" />
+                                                        <div class="item-media"><i class="icon icon-form-radio"></i></div>
+                                                        <div class="item-inner">
+                                                            <div class="item-title">Tümünü Göster</div>
+                                                        </div>
+                                                    </label>
+                                                </li>
+                                            </ul>
+                                        </div>		
+                                        
+                                    </div>
+                                    
+                                    
+                                    
+                                </div>
+                                <!--
+                                 <div class="modal-footer">
+                                 
+                                 </div>
+                                 -->
+                            </div> 
+                        </div>
+                    </div> 
+                </div> 
+                <div id="mail_form" class="modal fade" role="dialog">
+                    <div class="modal-dialog"> 
+                        <!-- Modal content-->
+                        <div class="modal-content">
+                            <div class="modal-header"> 
+                                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                <h3 class="modal-title">Raporu Mail At</h3>
+                            </div>
+                            
+                            <div class="modal-body"> 
+                                <form enctype="multipart/form-data" id="mail_gonderme_form" onsubmit="">
+                                    <div class="container-fluid">
+                                        <div class="row">
+                                            <div class="col-100">
+                                                <div class="form-group">
+                                                    <input type="text" name="e" id="e" class="form-control" placeholder="Mail Adresiniz"/>
+                                                    <input type="hidden" name="h" id="h" value=""/>
+                                                    <input type="hidden" name="tip" id="tip" value=""/>
+                                                </div>
+                                            </div>
+                                            <div class="col-100" style="text-align: center;"> 
+                                                <div class="form-group">
+                                                    <button type="button" id="mail_gonder_btn" class="btn btn-success" onclick="rapor_mail_gonder();">Gönder</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+                <div id="bebek_gelisimi_goster" class="modal fade" role="dialog">
+                    <div class="modal-dialog"> 
+                        <!-- Modal content-->
+                        <div class="modal-content">
+                            <div class="modal-header"> 
+                                <button type="button" class="close" data-dismiss="modal">&times;</button> 
+                                <h3 class="modal-title">&nbps;</h3>
+                            </div>					
+                            <div class="modal-body" style="text-align: center; "> 
+                                <iframe src="" frameBorder="0" style="width:100%;height:100%;border:solid 1px #fff;"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="kadin_gelisimi_goster" class="modal fade" role="dialog">
+                    <div class="modal-dialog"> 
+                        <!-- Modal content-->
+                        <div class="modal-content">
+                            <div class="modal-header"> 
+                                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                <h3 class="modal-title">&nbps;</h3>
+                            </div>					
+                            <div class="modal-body" style="text-align: center; "> 
+                                <iframe src="" frameBorder="0" style="width:100%;height:100%;border:solid 1px #fff;"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="myModalAjandaSuzmeSecenekleri" class="modal fade" role="dialog">
+                    <div class="modal-dialog"> 
+                        <!-- Modal content-->
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                
+                                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                <h3 class="modal-title">Randevu Tipi Seçiniz</h3>
+                            </div>
+                            
+                            <div class="modal-body ajanda_suz_secenekleri" id="ajanda_secenekleri" style=""> 
+                                <div class="row">
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('muayene');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Muayene Randevuları
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('muayeneilk');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Muayene - İlk Randevuları
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('muayenegebe');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/>Muayene - Gebe Randevuları
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('muayenetakip');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Muayene - Takip Randevuları
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('muayenediger');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/>Muayene - Diğer Randevular
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('muayenejnkl');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Muayene - JNKL Randevuları
+                                            </label>
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="row">  
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('opu');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Opu Randevuları
+                                            </label> 
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="row">  
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('transfer');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Transfer Randevuları
+                                            </label> 
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="row">  
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('iui');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Aşılama(IUI) Randevuları
+                                            </label> 
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="row">  
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('kanverme');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Kan Verme Randevuları
+                                            </label> 
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="row">  
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('spermiogram');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Spermiogram Randevuları
+                                            </label> 
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="row">  
+                                    <div class="col-100">
+                                        <div class="radio" onclick="calendar_getir('cerrahi');">
+                                            <label>
+                                                <input type="radio" value="1" id="randevulari_filtrele" name="randevulari_filtrele"/> Cerrahi Randevuları
+                                            </label> 
+                                        </div>
+                                    </div> 
+                                </div>
+                                
+                            </div>
+                            <!--
+                             <div class="modal-footer">
+                             
+                             </div>
+                             -->
+                        </div> 
+                    </div>
+                </div> 
+            </div>
+        </div>
+        </div>
+        
+        <!--
+         
+         
+         <div class="header" data-role="header">
+         <div id="logout_div" class="col-100" style="display:none;">
+         <div  class="pull-right" style="display:none;">
+         <a onclick="doktor_logout();" id="hasta_detay_date_icona"><img id="hasta_detay_date_icon" src="img/logout.png" alt="" title="Çıkış Yap" style="width:36px;height:36px;"/></a>
+         
+         </div>
+         
+         </div>
+         </div> 
+         
+         
+         -->
+        
+        
+        <footer class="footer" data-role="footer"> 
+            <div class="col-sm-5 pull-left"> 
+                <img src="img/footer_logo.png" alt="Tupbebex" title="Tupbebex"/>  
+            </div>
+            <div id="doktor_ayarlar" class="pull-right col-sm-5" style="text-align: right;">
+                <img src="img/settings_36.png" style="width:36px;height:36px;" alt="Ayarlar" title="Ayarlar"/> 	
+            </div>
+            <div id="hasta_mesajlar" class="pull-right col-sm-5" style="text-align: right;display:none;margin-top: -5px;">
+                <img src="img/mesajlar.png" style="width:48px;height:48px;" alt="Mesaj Gönder" title="Mesaj Gönder"/> 	
+            </div> 
+        </footer>
+        </div>
+        <script type="text/javascript" src="js/Date.format.min.js"></script>
+        <script type="text/javascript" src="js/app_calendar.js"></script>
+        <script type="text/javascript" src="js/app.js"></script>
+        <script type="text/javascript" src="cordova.js"></script>
+        <script type="text/javascript" src="lib/framework7/js/framework7.min.js"></script>
+        <script type="text/javascript" src="js/app_genel.js"></script>
+       
+        <script type="text/javascript" src="js/app_mesaj_gonder.js"></script>
+    </body>
+    
+</html>

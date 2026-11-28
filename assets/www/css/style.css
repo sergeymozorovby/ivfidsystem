@@ -1,0 +1,392 @@
+/*
+ statusbar-overlay sets the background color for the overlay. Black text is the default when the statusbar plugin is not added. When the
+ statusbar plugin is added, it also adds default setting to make the content white via:
+ 
+ <preference name="StatusBarStyle" value="lightcontent"/>
+ 
+ Setting the background color to black will allow the default light content (white text/icons) to show on it. The statusbar plugin is included
+ in the config.xml file and will be added by the CLI when you build locally.
+ 
+ See https://github.com/apache/cordova-plugin-statusbar
+ */
+
+.statusbar-overlay {
+    background: #ffffff;
+}
+
+
+a{cursor:pointer;color:#000;}
+a:hover{cursor:pointer;color:#000;text-decoration:none;} 
+ul, ol {
+    list-style: outside none none;
+}
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6{font-weight:600;}
+h1, .h1, h2, .h2, h3, .h3 {
+    margin-bottom: 0;
+    margin-top: 0;
+}
+h3, .h3 {
+    font-size: 20px;
+}
+#hasta_detayi_geri_btn{display:none;}
+body{
+  /*
+    background: #fef4fa url("/img/arka_plan.png") no-repeat scroll 0 0;
+   max-height: 920px;
+    max-width: 720px; */
+	font-family: "Lucida Grande",Helvetica,Arial,Verdana,sans-serif;
+	color:#000;
+	font-size:16px;
+}
+textarea{min-height:100px;}
+input{padding:5px;}
+button{font-weight:600!important;}
+.btn{font-size:14px;}
+td { /*white-space:pre-wrap ; word-wrap:break-word;*/}
+.table > thead > tr > th, .table > tbody > tr > th, .table > tfoot > tr > th, .table > thead > tr > td, .table > tbody > tr > td, .table > tfoot > tr > td{border-top:none;}
+.col-xs-1, .col-sm-1, .col-md-1, .col-lg-1, .col-xs-2, .col-sm-2, .col-md-2, .col-lg-2, .col-xs-3, .col-sm-3, .col-md-3, .col-lg-3, .col-xs-4, .col-sm-4, .col-md-4, .col-lg-4, .col-xs-5, .col-sm-5, .col-md-5, .col-lg-5, .col-xs-6, .col-sm-6, .col-md-6, .col-lg-6, .col-xs-7, .col-sm-7, .col-md-7, .col-lg-7, .col-xs-8, .col-sm-8, .col-md-8, .col-lg-8, .col-xs-9, .col-sm-9, .col-md-9, .col-lg-9, .col-xs-10, .col-sm-10, .col-md-10, .col-lg-10, .col-xs-11, .col-sm-11, .col-md-11, .col-lg-11, .col-xs-12, .col-sm-12, .col-md-12, .col-lg-12{min-height:0px;}
+.footer {
+	 
+    background-color: #fff; 
+	 
+    bottom: 0; 
+    height: 45px;
+    position: fixed;
+    text-align: left;
+    width: 100%;
+    z-index: 999;
+}
+.form-control{
+	border:none;
+	
+	border-bottom:1px solid #444;
+	
+} 
+.btn-success {
+    background-color: #00963f;
+    border-color: #4cae4c;
+    color: #fff;
+}
+#hasta_detay_ic .table tr td{ padding:0px;border-top:none;}
+#hasta_detay_date_icon{cursor:pointer;}
+#dr_randevu_notu{
+	border:none; 
+	border-bottom:1px solid #333;
+	
+}
+#dr_randevu_notu:focus{
+	border:none; 
+	border-bottom:2px solid #17a05e;
+	
+}
+select{border:none;}
+#hasta_randevu_ver label { 
+    margin-top: 5px; 
+}
+.form-control:focus{
+	border:none;
+	border-bottom:2px solid #17a05e;
+	
+}
+.textarea{
+	border:none;
+	border-bottom:1px solid #444;
+}
+.textarea:focus{
+	border:none;
+	border-bottom:2px solid #17a05e;
+	
+}
+#opu_doktor_seyi select{
+	width:100%;
+}
+#opu_doktor_seyi input{
+	width:100%;
+	border-left:unset;
+	border-right:unset;
+	border-top:unset;
+	border-bottom:1px solid #000;
+}
+#opu_doktor_seyi input:focus{
+	border:none;
+	border-bottom:2px solid #17a05e;
+	
+}
+
+.mesajlar_icon .green { 
+	margin:5px;
+	background-color:#44b39b; 
+	  border-radius: 50%;
+    display: block;
+	padding-top:2px;
+	padding-left:2px;
+    height: 40px;
+    text-align: center;
+    width: 40px;
+}
+.mesajlar_icon{cursor:pointer;}
+.mesajlar_icon .icon {
+    border: 3px solid #fff;/*
+	background-color:#17a05e;*/
+    border-radius: 50%;
+    display: block;
+    height: 35px;
+    text-align: center;
+    width: 35px;
+}
+
+.mesajlar_icon .icon span{ 
+	color:#fff;
+	
+}
+#hasta_arama_sayfasi h3{
+	color:#ed180d;
+	font-weight:600;
+	text-align:center;
+	
+}
+#hasta_detay_ic h3{ 
+	font-weight:600;  
+}
+#clear{clear:both;}
+#doktor_ayarlar,#hasta_mesajlar img{
+	cursor:pointer;
+}
+/*54222692645*/
+.hasta_list td{background:#d1cde6;color:#000;font-weight:600;}
+.hasta_list td:hover{background:#f9f9f9;}
+.hasta_arama_sayfasi{padding-bottom:50px;}
+#hasta_arama_sonuc_ic{overflow:scroll;overflow-x: hidden;}
+#hasta_arama_sonuc_ic table tr td a{display:block;}
+
+#hasta_detayi_alt_blok_gebe_izleme table tr td a{display:block;}
+#hasta_detayi_alt_blok_gebe_izleme table tr td {background: #d1cde6 none repeat scroll 0 0;color: #000;font-weight: 600;}
+#hasta_detayi_alt_blok_gebe_izleme table tr td  a{padding:8px!important;}
+#hasta_detayi_alt_blok_gebe_izleme table tr td :hover{background:#f9f9f9;}
+
+#hasta_detayi_alt_blok_cerrahi_izleme table tr td a{display:block;}
+#hasta_detayi_alt_blok_cerrahi_izleme table tr td {background: #e1ceda none repeat scroll 0 0;color: #000;font-weight: 600;}
+#hasta_detayi_alt_blok_cerrahi_izleme table tr td  a{padding:8px!important;}
+#hasta_detayi_alt_blok_cerrahi_izleme table tr td :hover{background:#f9f9f9;}
+
+#hasta_detayi_alt_blok_jinekoloji_izleme table tr td a{display:block;}
+#hasta_detayi_alt_blok_jinekoloji_izleme table tr td {background: #e1ceda none repeat scroll 0 0;color: #000;font-weight: 600;}
+#hasta_detayi_alt_blok_jinekoloji_izleme table tr td  a{padding:8px!important;}
+#hasta_detayi_alt_blok_jinekoloji_izleme table tr td :hover{background:#f9f9f9;}
+
+#hasta_detayi_ilac_bilgisi table tr td a{display:block;}
+#hasta_detayi_ilac_bilgisi table tr td {background: #e1ceda none repeat scroll 0 0;color: #000;font-weight: 600;}
+#hasta_detayi_ilac_bilgisi table tr td  a{padding:8px!important;}
+#hasta_detayi_ilac_bilgisi table tr td :hover{background:#f9f9f9;}
+
+#hasta_detayi_alt_blok_usg_izleme table tr td a{display:block;}
+/* #hasta_detayi_alt_blok_usg_izleme table tr td {background: #e1ceda none repeat scroll 0 0;color: #000;font-weight: 600;} */
+#hasta_detayi_alt_blok_usg_izleme table tr td  a{padding:8px!important;}
+#hasta_detayi_alt_blok_usg_izleme table tr td :hover{background:#f9f9f9;}
+
+#hasta_detayi_alt_blok_iui_izleme table tr td a{display:block;}
+/* #hasta_detayi_alt_blok_usg_izleme table tr td {background: #e1ceda none repeat scroll 0 0;color: #000;font-weight: 600;} */
+#hasta_detayi_alt_blok_iui_izleme table tr td  a{padding:8px!important;}
+#hasta_detayi_alt_blok_iui_izleme table tr td :hover{background:#f9f9f9;}
+
+#hasta_detayi_ultrason_menu table tr td a{display:block;}
+#hasta_detayi_ultrason_menu table tr td {background: #e1ceda none repeat scroll 0 0;color: #000;font-weight: 600;}
+#hasta_detayi_ultrason_menu table tr td  a{padding:8px!important;}
+#hasta_detayi_ultrason_menu table tr td :hover{background:#f9f9f9;}
+ 
+#dr_hasta_detay_randevular table {width:100%;border-top:1px solid #000;color:#000;margin-top:15px;}
+#dr_hasta_detay_randevular table tr td {background: #e1ceda none repeat scroll 0 0;color: #000;padding:5px;font-size:14px;} 
+
+.gpace td{padding-left:5px;padding-right:5px;}
+
+.randevu_ver_title{font-weight:bold;border-bottom:3px solid #5cb85c;}
+#doktor_saat_kapama h3{font-weight:bold;border-bottom:3px solid #5cb85c; color:#5cb85c;padding-bottom:20px;text-align:center;padding-top:10px;}
+#hasta_detayi_ilac_bilgisi h3, #hasta_detayi_alt_blok_gebebilgisi h3{color:#ed180d; text-align:center;font-weight:600;}
+#hasta_login_panel h3{color:#ed180d; text-align:center;font-weight:600;}
+#hasta_login_kod_gonder h3{color:#ed180d; text-align:center;font-weight:600;}
+#hasta_login_kodu_dogrula h3{color:#ed180d; text-align:center;font-weight:600;}
+#hasta_detayi_tekme_sayaci h3{color:#ed180d; text-align:center;font-weight:600;}
+#hasta_mesaj_gonder h3{color:#ed180d; text-align:center;font-weight:600;}
+#doktor_mesaj_listesi h3{color:#ed180d; text-align:center;font-weight:600;}
+#doktor_mesaj_detayi h3{color:#ed180d; text-align:center;font-weight:600;}
+#hasta_login_panel ul li a{display:block;padding-bottom:8px;padding-top:4px;}
+#hasta_login_panel ul li{border-bottom:1px solid #c9c9c9;}
+#tekme-sayacı-eksi-button {cursor:pointer;font-weight:bold;text-align:center;color:#fff;background-color: #ed180d;border-radius: 35px;width:70px;height:70px;padding-top:25px;}
+#tekme-sayacı-arti-button {cursor:pointer;font-weight:bold;text-align:center;color:#fff;background-color: #00963f;border-radius: 35px;width:70px;height:70px;padding-top:25px;}
+.mesaj_table{cursor:pointer;background-color:#fff;}
+.mesaj_table table:hover{background-color: #f5f5f5;}
+.mokunmadi{background-color:#f9f9f9;}
+.kv-file-upload{display:none!important;}
+.fileinput-upload {display:none!important;}
+
+.activeClass{
+    background: #5cb85c; 
+  }
+ .today{cursor:pointer;}
+ #doktor_calendar_icon{position: absolute; z-index: 9999;right:30px;bottom: 80px;background-color:#44b39b;border-radius: 50%;display: block;height: 50px;text-align: center;width: 50px;cursor:pointer;}
+ #doktor_calendar_icon img{width: 26px; height: 26px; margin-top: 5px;margin-top:11px;}
+
+
+*
+{
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+input,textarea
+{
+    -webkit-user-select: auto !important;
+    -khtml-user-select: auto !important;
+    -moz-user-select: auto !important;
+    -ms-user-select: auto !important;
+    user-select: auto !important;
+    font-size: 18px !important;
+}
+
+*{
+    -webkit-user-drag: none;
+    -moz-user-drag: none;
+    -ms-user-drag: none;
+    user-drag: none;
+}
+.hasta_ekle_icon{cursor:pointer;}
+#hasta_ekle_form h3{color:#ed180d; text-align:center;font-weight:600;padding-top:10px;padding-bottom:10px;}
+
+.fc-center h2{font-size:20px;}
+
+/* 
+#mesaj_count {
+				background: #ff9800 none repeat scroll 0 0;
+    background: #ee1111 none repeat scroll 0 0;
+    border: 2px solid #ee1111;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 13px;
+    font-weight: bold;
+    min-width: 27px;
+    padding: 2px 4px;
+    position: absolute;
+    right: 45px;
+    text-align: center;
+    top: 30px;
+}
+*/
+#hasta_arama_sayfasi .form-control{position:relative;text-transform: uppercase;} 
+#hasta_kayit_form .form-control{position:relative;text-transform: uppercase;} 
+#dr_hasta_ara_isim_remove, #dr_hasta_ara_soyisim_remove, #dr_hasta_ara_tel_no_remove{position:absolute; top:0px;right: 20px;}
+.display_none{display:none;}
+.selectbox_label::before {
+    background: #000 none repeat scroll 0 0;
+    content: "";
+    display: block;
+    font-weight: bold;
+    height: 38px;
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 20px;
+}
+ .selectbox_label{position:relative}
+.selectbox_label::after {
+    color: #fff;
+    content: ">";
+    font-size: 15px;
+    padding: 0 0 2px;
+    pointer-events: none;
+    position: absolute;
+    right: 7px;
+    top: 8px;
+    transform: rotate(90deg);
+}
+
+.selectbox_label select {
+    background-color: #f5f5f5;
+    background-image: linear-gradient(to bottom, #ffffff, #e6e6e6);
+    background-repeat: repeat-x;
+    border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.25);
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 1px 2px rgba(0, 0, 0, 0.05);
+    color: #333;
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.75);
+} 
+#hasta_detay_menu, #hasta_detay_bebek_menu_div{background:#FFB9CF;/*display:block;*/width:100%;}
+.progress-bar{background:#fff;color: #000;}
+.progress {background-color: #b02d32;overflow: unset;}
+.ppgebelik_zikkimi{position:absolute;border-radius:0 10px 10px 0;z-index:999;height: 14px;top: -5px;left: -2px;}
+.pgebelik_zikkimi{position:relative;z-index:777;height: 6px;border-radius: 0;}
+#gebelik_sonuc_tarihi{color:#888;}
+#hasta_ana_sayfa_ikinci_satir .btn-default{border:none;color:#D0021B;font-size:16px;font-weight:600;line-height:15px;padding-top:20px;}
+#hasta_ana_sayfa_ikinci_satir  span{font-size:13px;font-weight:normal;color:#888;clear:both;}
+#gelecel_muayene_saati{color:#D0021B!important;font-size:11px!important;}
+#hasta_detay_menu .col-sm-12 table, #hasta_detay_bebek_menu_div .col-sm-12 table{margin-bottom:15px;}
+#hasta_detayi_genel_menu .btn-default{max-height: 80px; min-height: 80px;color:#d0021b;padding:6px;3px;}
+#hasta_detay_falan_fistik1 .btn-default{max-height: 80px; min-height: 80px;color:#d0021b;}
+.ycolor{margin-top:13px;font-size:15px;font-weight:600;}
+.yacolor{margin-top:24px;font-size:15px;font-weight:600;}
+#hasta_detay_menu_btnlar .ycolor{margin-top:7px!important;}
+#hasta_detay_falan_fistik .btn {min-height: 78px;max-height: 78px;}
+.btn-default {border:none;}
+#hasta_detay_menu_btnlar{width:100%;margin-top:0px;margin-bottom: 15px;}
+.btn-group{ border: 1px solid #c2c3c5;border-radius: 30px;box-shadow: 0 3px #808284;}
+.btn-group .btn{border-radius: 30px;border-bottom-left-radius:30px;border-top-left-radius:30px;}
+.btn-group .btn-secildi{ position: relative!important;background-image: none!important;background-color: #ffb5cf!important;border:none!important;color: #556470!important;box-shadow: none!important;} 
+#kan_tahlili_table, #hasta_detay_bebek_menu_div{background-color:#ffb9cf;clear:both;margin-top:20px;width:100%;}
+#idrar_tahlili_table{background-color:#ffb9cf;clear:both;margin-top:20px;width:100%;}
+.tahlil_degerleri{background-color:#fff;width:100%;margin-bottom: 10px;}
+.tahlil_degerleri tr td{padding:10px!important;color:#d0021b!important;width:50%;}
+#kan_tahlili_table, #hasta_detay_bebek_menu_div tr td{padding-left:10px;color:#fff;font-weight:600px;} 
+#idrar_tahlili_table, #hasta_detay_bebek_menu_div tr td{padding-left:10px;color:#fff;font-weight:600px;} 
+#hasta_detayi_tekme_sayaci .col-sm-12, #hasta_detayi_kilo_sayaci .uygulamalar_back, #hasta_detayi_tansiyon_sayaci .uygulamalar_back{background: #ffb9cf none repeat scroll 0 0;border-radius: 5px;margin-top: 10px;box-shadow: 0 3px 0 rgba(50, 50, 50, 0.30);}
+#hasta_detayi_tekme_sayaci {background: #ffb9cf none repeat scroll 0 0;border-radius: 5px;margin-top: 10px;box-shadow: 0 3px 0 rgba(50, 50, 50, 0.30);}
+
+.uygulamalar .btn-success {background-color: #70b426;border-color: #70b426;border-radius: 5px;color: #fff;}
+#tekme_sayaci_count, #kilo_sayaci_count{/*color:#fff;*/ text-align: center; font-size: 95px;/*border:none;background:transparent;*/width:75px;}
+#tekme-sayaci-eksi-button, #tekme-sayaci-arti-button, #kilo-sayaci-eksi-button, #kilo-sayaci-arti-button{cursor:pointer;}
+#kilo_bilgisi,#tansiyon_bilgisi{background:#f1f5f8;margin-top:10px;} 
+#kilo_bilgisi .row, #tansiyon_bilgisi .row{border-bottom:solid 1px #979797;color:#434242;padding-top:20px;padding-bottom:10px;}
+
+.tansiyon_input tr td{font-size:85px!important; /*color:#fff;font-size:95px;width:40px;*/text-align:center;}
+.tansiyon_input .table input{text-align:center;float:left;width:125px;/*color:#fff;background:transparent;border:none;*/font-size:85px!important;}
+/* #hasta_detayi_ilac_bilgisi,#ilac_kullanim_detay{background:#f7f9fd;}  */
+#gunluk_ilaclar, #ilac_kullanim_detay table {padding:10px;}
+#gunluk_ilaclar, #ilac_kullanim_detay table tr{background:#fff;}
+.tooltip-inner{font-weight:600;}
+.alert{margin:10px 10px 20px;}
+#kan_tahlili_table a, #idrar_tahlili_table a{text-decoration:none;}
+.tooltip{display:block!important;}
+.merkez_secimi_satir ul li {float:none;}
+.btn {white-space: normal !important}
+#hasta_detayi_alt_blok_jinekoloji_bilgisi #form1{padding-left: 15px; padding-right: 15px; width: calc((100% - 16px * 0) / 1);}
+#hasta_detayi_alt_blok_usg_izleme #form1{padding-left: 15px; padding-right: 15px; width: calc((100% - 16px * 0) / 1);}
+#hasta_detayi_alt_blok_iui_izleme #form1{padding-left: 15px; padding-right: 15px; width: calc((100% - 16px * 0) / 1);}
+#temizle_span{cursor:pointer;}
+#doktor_randevular .right{float:right;margin-right: 10px;margin-top: 10px;}
+.ibaslik{font-weight:bold;padding:2px;}
+.ideger{color:#E91E63;font-weight:500;padding-left:1px;padding-right:2px;}
+#ajanda_istatistik table{font-size:12px;}
+#ajanda_istatistik .badge{padding:5px;margin-left:5px;}
+
+.arama_sonuc_nokta {
+height: 10px;
+    line-height: 10px;
+    padding-top: 5px;
+    width: 30px;
+}
+.arama_sonuc_nokta span {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: normal;
+    margin-top: -16px;
+    vertical-align: middle;
+}
+.fc-event, .fc-event:hover, .ui-widget .fc-event{color:#333;}
+/* .4eee94{background-color:#4eee94;} */
+/* .00b2ee{background-color:#00b2ee;} */
+/* .add8e6{background-color:#add8e6;} */
+/* .ffc1c1{background-color:#ffc1c1;} */
+/* .d8bfd8{background-color:#d8bfd8;}  */
+/* .ffc125{background-color:#ffc125;}  */
