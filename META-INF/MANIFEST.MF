@@ -1,0 +1,1451 @@
+Manifest-Version: 1.0
+Built-By: Generated-by-ADT
+Created-By: Android Gradle 2.3.3
+
+Name: assets/www/plugins/cordova-plugin-datepicker/www/android/DatePic
+ ker.js
+SHA1-Digest: N6JMwKE15xnVjkVDusSOgufZuQY=
+
+Name: assets/www/img/sperm@2x.png
+SHA1-Digest: tbbw4ydM7sLJVg13HW+7gq37SGM=
+
+Name: assets/www/css/font-awesome/fonts/eski/fontawesome-webfont.ttf
+SHA1-Digest: YiXMxOyU0GDxnvq5fKQthChFuUk=
+
+Name: assets/www/lib/framework7/jade/panels.jade
+SHA1-Digest: ep70yNzDAXjV394sJgZdN6JNnPU=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_high
+ light-hard_70_000000_1x100.png
+SHA1-Digest: doa/SS5duCarljrwUEjgLwLe+ag=
+
+Name: res/drawable-xxhdpi-v4/ic_action_remove.png
+SHA1-Digest: GbOqf2Yga6qVAxaA3ec35ac0Yio=
+
+Name: assets/www/css/font-awesome/scss/_larger.scss
+SHA1-Digest: lA4cXrxpAoO/ruklYM8V+r7b9qk=
+
+Name: assets/www/cordova-js-src/plugin/android/app.js
+SHA1-Digest: f7p1rHw6kBqunadJYz5vUi7ZElM=
+
+Name: res/drawable-xxhdpi-v4/ic_action_next_item.png
+SHA1-Digest: c25EZH3BjQyHSy++YinAPl3kQmE=
+
+Name: assets/www/plugins/cordova-plugin-file/www/requestFileSystem.js
+SHA1-Digest: x05tyZDA/4j3b1WkAhpGW6GSPbQ=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_flat
+ _15_cd0a0a_40x100.png
+SHA1-Digest: Mg+FO/gI/jXH2h3wvOUG70eCKC8=
+
+Name: assets/www/fonts/glyphicons-halflings-regular.ttf
+SHA1-Digest: RLwYUPVwlyJnsWmuGPHLBrYR/6I=
+
+Name: assets/www/lib/framework7/jade/calendar.jade
+SHA1-Digest: dqcH5P5iqCX0y9womZnf1UqW2s8=
+
+Name: assets/www/img/bt-arti.png
+SHA1-Digest: INmQ+f+mpQbOAkZ5IZMtCyOly3Y=
+
+Name: assets/www/css/font-awesome/css/font-awesome.min.css
+SHA1-Digest: +1tJQm3ufxUIUA5pjRs8awTI/M4=
+
+Name: assets/www/plugins/cordova-plugin-file/www/FileWriter.js
+SHA1-Digest: KOQT24AvLTRSRmDMCMi31euVtUo=
+
+Name: assets/www/plugins/cordova-plugin-file/www/Entry.js
+SHA1-Digest: iiAvFfI7ZDC0914q8fHNGZVk6ac=
+
+Name: assets/www/js/uploads/css/fileinput.min.css
+SHA1-Digest: 4J5FD49v8ZlGQH582x1fWombAbI=
+
+Name: resources.arsc
+SHA1-Digest: nvQHdb7F0VQEL0DSv/u9TaqW+uo=
+
+Name: assets/www/img/baby-silhouette-clip-art-at-clker-com-vector-clip
+ -art-online-Rd16Pg-clipart.png
+SHA1-Digest: 665g3SEO71LSagm1SPfhc9US/P4=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_high
+ light-soft_100_deedf7_1x100.png
+SHA1-Digest: Yit/DRf9LY52q81EiNNB+xXJb6c=
+
+Name: assets/www/img/settings_36.png
+SHA1-Digest: g7rsIaYaeLQ+01yuh2cnLyWkBbY=
+
+Name: assets/www/plugins/cordova-plugin-dialogs/www/android/notificati
+ on.js
+SHA1-Digest: nu/Fi2GmDSQLjdJmhYmgrSR6nQQ=
+
+Name: res/drawable-mdpi-v4/ic_action_previous_item.png
+SHA1-Digest: hQHJ4uWUXYR/W5HKEfkoL0otUKY=
+
+Name: res/anim/image_pop_in.xml
+SHA1-Digest: ljhzdjFTXQ05Pg/ihq71dYlrSv4=
+
+Name: assets/www/plugins/cordova-plugin-device-orientation/www/Compass
+ Error.js
+SHA1-Digest: Xl3znm6uhVuVOsB3HYQdyJmXJYQ=
+
+Name: assets/www/cordova-js-src/android/nativeapiprovider.js
+SHA1-Digest: FVwW8q5pXNyqdiSUoAgfev5NTHs=
+
+Name: assets/www/img/video.png
+SHA1-Digest: GBcEeetzeqRGXxzcSsSX/z8M74U=
+
+Name: assets/www/lib/framework7/jade/pull-to-refresh.jade
+SHA1-Digest: 6V9BpnXcu8BtHMWOF+wOm7lzNww=
+
+Name: assets/www/fonts/icomoon/icomoon.eot
+SHA1-Digest: R/zi1nTTVk3S/OhKftZRn+kizXA=
+
+Name: assets/www/js/fancybox/source/blank.gif
+SHA1-Digest: La6qi18Z8LwgnZdsAr1qy1GwCwo=
+
+Name: assets/www/css/font-awesome/less/fixed-width.less
+SHA1-Digest: 7AwkuXGE2rhhd2YPSGuNCM1jbEI=
+
+Name: assets/www/img/profile.png
+SHA1-Digest: J4G7iC1qNiTHwVa4bM6tYr8xtbw=
+
+Name: res/drawable/grid_background.xml
+SHA1-Digest: IODq1558sX3IsxzxlTNGFM+Uw94=
+
+Name: assets/www/img/sperm.png
+SHA1-Digest: HPLECeeMLGOKFw7eh/4rrugcu8E=
+
+Name: assets/www/lib/framework7/img/i-form-url-ios.svg
+SHA1-Digest: U6bnK7YFz+L7HYP+42lfcPFDH74=
+
+Name: assets/www/css/font-awesome/less/mixins.less
+SHA1-Digest: PFs2sAaTcrUl7Yu7z2s9TSvtTng=
+
+Name: assets/www/js/datetimepicker/moment_en.js
+SHA1-Digest: C9q+544JtJLPTsRJP3vjTXww/7g=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_gloss-wave_35_f6a828_500x10
+ 0_.png
+SHA1-Digest: NiTjJOhT+ptEi/GvALIOI72R4ww=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_highlight-soft_100_eeeeee_1
+ x100.png
+SHA1-Digest: paHhBTpa9Eyc2TXXdWGBoNJloUw=
+
+Name: assets/www/img/envelope.png
+SHA1-Digest: Z7EeGnD+RSu6EnTtSkCi5ECY8gk=
+
+Name: assets/www/plugins/cordova-plugin-file/www/FileReader.js
+SHA1-Digest: gWrs8WODrh+zjL/bbSpyz1po+lY=
+
+Name: assets/www/fonts/icomoon/icomoond41d.eot
+SHA1-Digest: R/zi1nTTVk3S/OhKftZRn+kizXA=
+
+Name: assets/www/lib/framework7/img/i-form-gender-ios.svg
+SHA1-Digest: +lDAEhazYaMaVF4Lc0z26KfL+p0=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-icons_f
+ fffff_256x240.png
+SHA1-Digest: /jEwLk+udEIDdyFfWHVxZ+CibFk=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.standalone.cs
+ s
+SHA1-Digest: m5ZMHL+UAbrfT+cUP9DLuLO7VVI=
+
+Name: res/drawable-hdpi-v4/screen.png
+SHA1-Digest: 2RA0Be+PCEIVK17XEW+vK/H8dqw=
+
+Name: assets/www/lib/framework7/jade/list-view.jade
+SHA1-Digest: nGI/qU0pESgmUzdSXksOASAN68I=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.standalone.mi
+ n.css.map
+SHA1-Digest: 2EoM21AJRmO4za/e3FjAWerMfAI=
+
+Name: assets/www/css/font-awesome/fonts/fontawesome-webfont.eot
+SHA1-Digest: llzo9oj+2+7VBO/UmLycFiLRI2I=
+
+Name: res/drawable-xhdpi-v4/screen.png
+SHA1-Digest: 4d37gj/THK2UbICcOscbA1CluoA=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.min.css
+SHA1-Digest: LQcVNNGF695NX9AiD8ECbFoYndE=
+
+Name: assets/www/lib/framework7/jade/tabs.jade
+SHA1-Digest: kKGhwzkotdyi+LyRp1aYlvrgXR8=
+
+Name: assets/www/css/font-awesome/scss/font-awesome.scss
+SHA1-Digest: R7ONZcR2e4QJgtNByTbyvIf3Fwk=
+
+Name: assets/www/lib/framework7/css/framework7.material.min.css
+SHA1-Digest: YmYmU7QOx4sY/P8wvJVUQ3+I5vg=
+
+Name: assets/www/lib/framework7/jade/login-screen.jade
+SHA1-Digest: s9lz8Nnznc9jXqoAkqEJh+5AD1w=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/jquery-ui.custom.min.js
+SHA1-Digest: XBSDrV+fx1czo6e+1LB/p9/H4To=
+
+Name: assets/www/css/font-awesome/fonts/eski/fontawesome-webfont.svg
+SHA1-Digest: 5HECMoa33R0szHL2cKRxz9/q+rc=
+
+Name: assets/www/plugins/cordova-plugin-camera/www/CameraPopoverHandle
+ .js
+SHA1-Digest: 7WlmlbJGiuqMX0K/shBhfha7IUs=
+
+Name: assets/www/js/datetimepicker/bootstrap-datetimepicker.min.css
+SHA1-Digest: qJSt1fNxRrrhYzPDU6MKpvddjN8=
+
+Name: assets/www/css/font-awesome/scss/_list.scss
+SHA1-Digest: S1PuAVE9+LnOdkQrLY8YUWE6Q1w=
+
+Name: assets/www/js/uploads/js/fileinput.js
+SHA1-Digest: SMKR3j1lJaw9L6DrEuvhlxO2qrA=
+
+Name: assets/www/css/bootstrap.css.map
+SHA1-Digest: ylDZF2V6FjHVjODHkWBHYNVTLRI=
+
+Name: assets/www/lib/framework7/jade/swiper-loop.jade
+SHA1-Digest: P9pWRwefti9JzMqksTpZkMKkeEw=
+
+Name: assets/www/js/datetimepicker/moment.js
+SHA1-Digest: C9q+544JtJLPTsRJP3vjTXww/7g=
+
+Name: assets/www/js/uploads/js/fileinput_locale_tr.js
+SHA1-Digest: uZo3JKnvqfYc2nzIds9UPDN8YVU=
+
+Name: assets/www/lib/framework7/jade/tabs-swipeable.jade
+SHA1-Digest: QwOxWQNXelTU4N4QJ8MKoVcwvEo=
+
+Name: assets/www/lib/framework7/jade/about.jade
+SHA1-Digest: N4B4RqiZk/YkVzMCoQi9H7FQ1Zs=
+
+Name: res/drawable-mdpi-v4/screen.png
+SHA1-Digest: 8CuDOUsyQrQn9tem6EPq7yyIU8k=
+
+Name: assets/www/cordova-js-src/android/promptbasednativeapi.js
+SHA1-Digest: WY63KRIwUfBJT7ADJajHaAGlUMA=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.standalone.min
+ .css.map
+SHA1-Digest: FvQ+KGuGalvwOq/T95yPSfPfVQc=
+
+Name: assets/www/css/bootstrap-theme.min.css
+SHA1-Digest: 3+qGz9meXdNnBMZLR+mQUoHBHNk=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_gloss-wave_35_deedf7_500x10
+ 0.png
+SHA1-Digest: IHQRY9g8J45hXukHgw5IEBBWXQA=
+
+Name: assets/www/lib/framework7/css/framework7.ios.colors.css
+SHA1-Digest: CBFBZJjDayDJC1lM/6KKNMqEPlo=
+
+Name: fabric/io.fabric.sdk.android.fabric.properties
+SHA1-Digest: W0hbFEN3r+tGvljSDptBQDQflv8=
+
+Name: assets/www/css/font-awesome/less/list.less
+SHA1-Digest: 9TvCCIShQQ2VC0o2ozDFGBqLVas=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.min.css
+SHA1-Digest: Ep9ROobkDNi88KTK8IEOYNmtDEM=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_228ef1_256x240.png
+SHA1-Digest: 2n4tGKPm1JEeg/isQXpQeR2EMdA=
+
+Name: assets/www/plugins/cordova-plugin-camera/www/CameraConstants.js
+SHA1-Digest: YSUMchEQBki7s5xzBFNcintt/Qs=
+
+Name: res/drawable-xxhdpi-v4/icon.png
+SHA1-Digest: tzLCh6ljedMb+uBL6Ha+xYdYJ3o=
+
+Name: assets/www/plugins/cordova-plugin-shared-preferences/www/SharedP
+ references.js
+SHA1-Digest: 1y/TBR/HirtDff9EZOsNWqvq9wg=
+
+Name: assets/www/js/jquery-ui/jquery-ui.structure.min.css
+SHA1-Digest: 9NfFJAoHXUnW3ZEsCzA+v4cCtWA=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.standalone.cs
+ s.map
+SHA1-Digest: BwJowXbogGwl9jmcBjJIdRgpaJc=
+
+Name: assets/www/js/fancybox/source/helpers/fancybox_buttons.png
+SHA1-Digest: 44WxOVFsaBPc1kuPxDHDZM6v5fM=
+
+Name: assets/www/img/cordova.png
+SHA1-Digest: 0fQz+aKXX8MbCT9t4Ay/19Bi9PE=
+
+Name: assets/www/plugins/cordova-plugin-file/www/File.js
+SHA1-Digest: ja/bnl+UK0vi8DrvwuElsrA8EUY=
+
+Name: res/drawable-mdpi-v4/ic_action_remove.png
+SHA1-Digest: nKigmEPh2ytFH29tSmzdel83ejA=
+
+Name: assets/www/js/mdatepicker/lib/scss/picker.scss
+SHA1-Digest: 03eHJb9ErjN1REIQ425jWmOETgc=
+
+Name: assets/www/lib/framework7/jade/lazy-load.jade
+SHA1-Digest: 7gh2YPsH0Ilz+vPRoNYopvcCOmU=
+
+Name: assets/www/img/baby-silhouette-clip-art-at-clker-com-vector-clip
+ -art-online-Rd16Pg-clipart@2x.png
+SHA1-Digest: FZByXN42uXVfLVCHo873Gh+9ctc=
+
+Name: assets/www/fonts/glyphicons-halflings-regular.svg
+SHA1-Digest: Tc8KuJb1QXBH+IHekbrRDcvaSMY=
+
+Name: assets/www/js/fancybox/source/jquery.fancybox.js
+SHA1-Digest: 1xYCy8ozuezberKRt/hqSVMPNgE=
+
+Name: assets/www/lib/framework7/img/i-form-name-ios.svg
+SHA1-Digest: xQVT5lZucrSCSWV1F3aTQOIoheo=
+
+Name: assets/www/js/fastclick.js
+SHA1-Digest: HWrtoEgNDky2GY7fdxnWAdSuLMw=
+
+Name: assets/www/img/bayb-s@2x.png
+SHA1-Digest: t08CuYXq8cy47SSao53ua890ofs=
+
+Name: assets/www/lib/framework7/jade/swiper-3d-coverflow.jade
+SHA1-Digest: 0LDHtV+vLpll38hZlo96DPXe0YY=
+
+Name: assets/www/img/envelope-o.png
+SHA1-Digest: bW6YjQRTvusGjMJUC8qSxdItxkI=
+
+Name: assets/www/lib/framework7/js/framework7.js.map
+SHA1-Digest: yqJPclNFgxL1pT2a2EzaeKoKhYo=
+
+Name: assets/www/lib/framework7/jade/bars.jade
+SHA1-Digest: eMXV2C5kYFk0ntmARv2sH/WwBW8=
+
+Name: assets/www/lib/framework7/img/i-form-name-material.svg
+SHA1-Digest: 4xcRn3njxBm//PJAIRL01A42Dso=
+
+Name: assets/www/js/uploads/js/plugins/canvas-to-blob.js
+SHA1-Digest: a40Nx/pokeG8FJWwe5Mru5Ifylg=
+
+Name: assets/www/lib/framework7/jade/virtual-list.jade
+SHA1-Digest: 2mTuT9A4RdqzQEbcztaFOus19pU=
+
+Name: assets/www/js/mdatepicker/dist/css/datepicker.css
+SHA1-Digest: rR7V+8ZjcirrRZAvsiZpXiJPz80=
+
+Name: fabric/com.crashlytics.sdk.android.answers.properties
+SHA1-Digest: 3xZnc6M9KscmXov9oai0tmwe/mc=
+
+Name: assets/www/lib/framework7/js/framework7.js
+SHA1-Digest: J+1H1jiUPtcgpyba/xZWYkj9J+I=
+
+Name: assets/www/css/font-awesome/less/animated.less
+SHA1-Digest: Qh8sThAZHxSME7ijTl/z9ITUw5M=
+
+Name: assets/www/lib/framework7/jade/searchbar.jade
+SHA1-Digest: O6iOrf0NyiKTTtMro6PwmdtlBMk=
+
+Name: assets/www/js/mdatepicker/lib/template/scrim.hbs
+SHA1-Digest: 4oOEp5t01e8PRa0jhe2zI+GPpbg=
+
+Name: assets/www/js/bootstrap.js
+SHA1-Digest: E/tsOPLwtFwJakJZWsaCUdkbzok=
+
+Name: fabric/com.crashlytics.sdk.android.beta.properties
+SHA1-Digest: qtPpMVF06eiSgH8loSbkH3dXOTU=
+
+Name: assets/www/plugins/cordova-plugin-file/www/FileUploadOptions.js
+SHA1-Digest: ZeQh8vlFEjR1ArLhu9Ocz/+ZDNM=
+
+Name: assets/www/js/bootstrap-checkbox-1.4.0/i18n/tr.js
+SHA1-Digest: rJ9xUKmGcUNOQWGacc8bCyRAkg4=
+
+Name: assets/www/js/jquery.js
+SHA1-Digest: /ukXq1yexqUiLNnMfpBhsABh5ek=
+
+Name: assets/www/fonts/glyphicons-halflings-regular.eot
+SHA1-Digest: hrb2K3hT5n0+Y19lEqWl78WOo8M=
+
+Name: assets/www/js/mdatepicker/dist/js/datepicker.standalone.js
+SHA1-Digest: 6u3vSTdg1+I+/OjA2G49aRNARYQ=
+
+Name: res/layout/multiselectorgrid.xml
+SHA1-Digest: EHtJVz/JepgiHVcp/xoaOdEsw94=
+
+Name: assets/www/lib/framework7/jade/infinite-scroll.jade
+SHA1-Digest: ZbIDhjC3KjlBsrfxF4X2YPbGnEs=
+
+Name: assets/www/js/app.js
+SHA1-Digest: /5VLjxo7Ohq6wXCNkgjuyjIA0C8=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_glass_65_ffffff_1x400.png
+SHA1-Digest: lwJncr8Jf3bNezWAPieCyCCnMI0=
+
+Name: assets/www/css/font-awesome/fonts/eski/FontAwesome.otf
+SHA1-Digest: YnCkpWGmn+9fXMGM3578JW7CzL4=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.standalone.css
+SHA1-Digest: eUSQ0M0UBPYmmMtDUI6dROGeeqg=
+
+Name: assets/www/lib/framework7/css/framework7.ios.css
+SHA1-Digest: LuJAznbpsNcO23NcfC1zN3R+kGs=
+
+Name: assets/www/lib/framework7/img/i-form-calendar-ios.svg
+SHA1-Digest: dvLjkBpKGsYC88EtYKlf6aIUSRY=
+
+Name: assets/www/css/font-awesome/scss/_mixins.scss
+SHA1-Digest: TziBA0pMEcrozJFfKIR3tJijV6I=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.css
+SHA1-Digest: qgPBm4w8d8uf5ip3Elt/UON2XnA=
+
+Name: assets/www/lib/framework7/jade/color-themes.jade
+SHA1-Digest: 6RKgnqXvfqpD4WY8IX1jvz2MfsE=
+
+Name: assets/www/img/icon.png
+SHA1-Digest: EMqhrU+Oc5Ash9mMIgsN+6A+hCU=
+
+Name: assets/www/img/favicon.ico
+SHA1-Digest: cKczviY0dZKUpLDDYgyIRc0kmmk=
+
+Name: assets/www/lib/framework7/img/i-form-gender-material.svg
+SHA1-Digest: zrVNXnpiz3vUPxtijgPaHAtyj8Q=
+
+Name: assets/www/lib/framework7/jade/tabs-static.jade
+SHA1-Digest: g2zyX+DkIHs+/JEYsu9o4uUHHyw=
+
+Name: assets/www/lib/framework7/css/framework7.ios.rtl.css
+SHA1-Digest: WDQvqHXeuh9L7Jd3LwxLJH53JPE=
+
+Name: res/drawable-xxhdpi-v4/screen.png
+SHA1-Digest: 8dzWd5hdNrLTWPncWnuQ2YGECkQ=
+
+Name: assets/www/js/datetimepicker/bootstrap-datepicker_tr.js
+SHA1-Digest: mUnLd52XivMPcjiv0IVmBsfXJm4=
+
+Name: assets/www/css/icomoon.css
+SHA1-Digest: /yZRvnI6ZlmeiBclUFNj6mMfvag=
+
+Name: assets/www/plugins/cordova-plugin-app-version/www/AppVersionPlug
+ in.js
+SHA1-Digest: 6r5yCLaYjhwBRMu0lyQZN2I+8bo=
+
+Name: assets/www/plugins/cordova-plugin-file/www/android/FileSystem.js
+SHA1-Digest: FOPC0X4WpjkiJ44VAUnRpTizgmw=
+
+Name: res/drawable-xhdpi-v4/ic_action_discard_dark.png
+SHA1-Digest: Qitu51ceBPaMKZXdJnPDb3MTNTM=
+
+Name: assets/www/lib/framework7/jade/swiper-parallax.jade
+SHA1-Digest: hOTy0uApsbo/Qo3nydpKRBX9/UA=
+
+Name: assets/www/lib/framework7/jade/preloader.jade
+SHA1-Digest: YTJN42UyiLuwjtaPw3O0UHZcMvo=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_3d80b3_256x240.png
+SHA1-Digest: jQgfBMmpdU8AtRBaesMzaq5wKYQ=
+
+Name: assets/www/plugins/in.edelworks.sharedpreferences/www/sharedpref
+ erences.js
+SHA1-Digest: WVHDwWk0dSvuoy8RYIpUUjJfzO0=
+
+Name: assets/www/plugins/cordova-plugin-image-picker/www/imagepicker.j
+ s
+SHA1-Digest: b3zS1KK/1gHx/kVrdlsU7XAzsfk=
+
+Name: assets/www/plugins/cordova-plugin-file/www/DirectoryEntry.js
+SHA1-Digest: CYjJqRBs/lmJoo3XE/YdFBnPd8c=
+
+Name: assets/www/lib/framework7/jade/swiper-vertical.jade
+SHA1-Digest: nMnxNTKzUN9uHOLiaCGv0a70MmY=
+
+Name: assets/www/lib/framework7/js/gebex.js
+SHA1-Digest: FcbGc1kIlUwYa801xRQPRse3R7o=
+
+Name: assets/www/css/bootstrap.min.css
+SHA1-Digest: IkyfmtEbSVNYqmHb1T6DjpthAVs=
+
+Name: assets/www/lib/framework7/jade/swiper-gallery.jade
+SHA1-Digest: QzJwF0wdNI/uBlI50AoIcC2pcks=
+
+Name: assets/www/js/ActionSheet.js
+SHA1-Digest: nXguwsz9FE7n//HJv6QkBpHdrk4=
+
+Name: assets/www/plugins/cordova-plugin-globalization/www/globalizatio
+ n.js
+SHA1-Digest: gvaQk4rC/yM9BtT1lzck2XUTjK8=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.standalone.min
+ .css
+SHA1-Digest: 760f6pHdcDlOPDSu0iFBsOZ2Emk=
+
+Name: assets/www/lib/framework7/jade/contacts.jade
+SHA1-Digest: yQCEuAMoJ5qwiTMvZ8B9yalGSdU=
+
+Name: res/layout/actionbar_done_button.xml
+SHA1-Digest: pJlkkWfrSSuQTRo0HCBGwHRDT24=
+
+Name: assets/www/lib/framework7/js/autocomplete-languages.json
+SHA1-Digest: iWVlRv4mwvoeR+LNJcmDqnKK3jE=
+
+Name: assets/www/js/fancybox/source/helpers/jquery.fancybox-buttons.cs
+ s
+SHA1-Digest: Y5TEgJIIV4iowO9yZwsGUgBiMaE=
+
+Name: assets/www/js/app_calendar.js
+SHA1-Digest: M2W5A3gDVIZ6lX6n+euLmVsOSVw=
+
+Name: assets/www/js/fancybox/source/fancybox_sprite@2x.png
+SHA1-Digest: MMWJE/Mn4o9GagD0wayAAbVgrtg=
+
+Name: assets/www/js/uploads/js/plugins/sortable.min.js
+SHA1-Digest: le3vbaUtKTJuqozSaYLBzL7gmaM=
+
+Name: res/layout/call_screen.xml
+SHA1-Digest: iTCpC8dsimmqG9Ge51xchExJ+xQ=
+
+Name: assets/www/css/font-awesome/less/larger.less
+SHA1-Digest: 5xGegtxQVA28NHK7p9dCgoFafsw=
+
+Name: assets/www/img/bt-eksi@2x.png
+SHA1-Digest: nSJBrFe/nEiTanYOpVKt3ftjqNw=
+
+Name: assets/www/js/mdatepicker/lib/js/index.js
+SHA1-Digest: YPF82JgeMYr8V+zCJUPeHN4042o=
+
+Name: assets/www/fonts/icomoon/icomoon.ttf
+SHA1-Digest: uYJE+v+pUs46iiCMlCENaFn/Z9Q=
+
+Name: assets/www/css/bootstrap-theme.min.css.map
+SHA1-Digest: h/ff1513BRrC7KfQk9lh+9HI9us=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_highlight-soft_75_ffef8f_1x
+ 100.png
+SHA1-Digest: fntfwfYqEsYQ5N4ZCp1sWCTqoIg=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.min.css.map
+SHA1-Digest: FOa12XvSQ52sRp1iKIpIgzo1IGA=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/jquery.min.js
+SHA1-Digest: eqgA+KOYFrXLHldWPPbRKj0UPy4=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.standalone.css
+ .map
+SHA1-Digest: af6dO/h0ktjWReQVlk1Heqcyz8k=
+
+Name: assets/www/js/mdatepicker/lib/js/datepicker.js
+SHA1-Digest: 1CIr6gGAyeJBX+JQBWHVdskdxnI=
+
+Name: assets/www/lib/framework7/jade/swipe-delete.jade
+SHA1-Digest: 8huKbAUVOa11b7lkhDGyp2XMV0E=
+
+Name: assets/www/js/mdatepicker/dist/js/datepicker.js
+SHA1-Digest: cpuA7qldiB3nmOw3W6kapJ5uM2s=
+
+Name: res/drawable-xhdpi-v4/ic_action_previous_item.png
+SHA1-Digest: 0dsU8dFcc2mtwhzv/EDl6N0yNE0=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_high
+ light-soft_25_ffef8f_1x100.png
+SHA1-Digest: Z3ydUtZkxwh1ic3E4snRJfDMliE=
+
+Name: assets/www/lib/framework7/jade/accordion.jade
+SHA1-Digest: uM0qkA35fkbPSRJi8KSVudg9gnA=
+
+Name: assets/www/lib/framework7/img/i-form-tel-ios.svg
+SHA1-Digest: W4FiWQjzxbw4tbZKosQjJEB1wHU=
+
+Name: assets/www/lib/framework7/jade/forms-checkboxes.jade
+SHA1-Digest: 6NpVuepcW5mfQvluhAJ2OOJkAe8=
+
+Name: assets/www/js/jmobile.js
+SHA1-Digest: yaJ1urBmQimWJyOcxZyXJDJdtko=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_highlight-soft_75_ffe45c_1x
+ 100.png
+SHA1-Digest: fhRzDGwZx2iV5SQqVUsWMlZyBJ0=
+
+Name: assets/www/lib/framework7/img/i-form-password-material.svg
+SHA1-Digest: WodaETq+I4zkoj/8KgyhYdA5aBo=
+
+Name: assets/www/plugins/cordova-plugin-file/www/Metadata.js
+SHA1-Digest: lSULV9d5qi1j9OPLB4Hosx6j0Uc=
+
+Name: assets/www/lib/framework7/img/i-form-password-ios.svg
+SHA1-Digest: JOV6v5xKjYAyr1Ew33NknUMQQU4=
+
+Name: assets/www/js/jquery-ui/jquery-ui.theme.min.css
+SHA1-Digest: 8DgJgoimfN1NONOX9M0vQnoX1Eo=
+
+Name: assets/www/js/datetimepicker/moment_tr.js
+SHA1-Digest: pxerAZZXySiv1kvJx88HZf6HCRk=
+
+Name: assets/www/lib/framework7/less/kitchen-sink.less
+SHA1-Digest: vxskdOSouDxoZ+TG7s3y7h8z1A8=
+
+Name: assets/www/css/font-awesome/scss/_stacked.scss
+SHA1-Digest: z2dS7mCa826yk6cZfIjTHsrLvHQ=
+
+Name: assets/www/img/logout.png
+SHA1-Digest: +r2o8A8216gFsa3561NRl9OCs8Q=
+
+Name: assets/www/css/bootstrap-theme.css.map
+SHA1-Digest: Wx/fsmZtR41bSRHHu9Se2/G0f7E=
+
+Name: assets/www/js/uploads/js/plugins/sortable.js
+SHA1-Digest: bKQi2AS1eKt8w/RGCzGEFJQqyd8=
+
+Name: assets/www/img/_oldsettings_36.png
+SHA1-Digest: xo+FuMVy7tXFU6OKsmC+AHjnn88=
+
+Name: assets/www/js/fullcalendar-2.9.1/lang/tr.js
+SHA1-Digest: tDL6QYTtp1zMj72jrsDMjSU7GdA=
+
+Name: assets/www/plugins/cordova-plugin-file/www/DirectoryReader.js
+SHA1-Digest: CVpa/hRf2jriI9TU9a4elIqUkjo=
+
+Name: assets/www/img/bt-arti@3x.png
+SHA1-Digest: woXhr+GliykTHUcUMRSskC2YoGI=
+
+Name: assets/www/js/uploads/js/locales/tr.js
+SHA1-Digest: s8XgGN0FzWQOYPSUYaGVYe7iIQA=
+
+Name: assets/www/lib/framework7/jade/swiper-pagination-fraction.jade
+SHA1-Digest: XFnTvMBK9vVJ7eGTyijCsVovnEw=
+
+Name: assets/www/plugins/cordova-plugin-file/www/resolveLocalFileSyste
+ mURI.js
+SHA1-Digest: w3t1biH+8dxzfte0Ge1k+RdbFHE=
+
+Name: assets/www/lib/framework7/img/i-form-email-ios.svg
+SHA1-Digest: rzzCp2YZvE42QcUEEReCgrqkWio=
+
+Name: assets/www/plugins/cordova-plugin-file/www/fileSystems.js
+SHA1-Digest: uG5p9doefpgxGzH8XmEaDtS/1EU=
+
+Name: assets/www/js/fullcalendar-2.9.1/fullcalendar.css
+SHA1-Digest: ELnoII5bmimPxQCc32wvp9U/n6o=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: Ocgz6hrcL//ulRbFzqndUzScxH4=
+
+Name: assets/www/js/fancybox/source/jquery.fancybox.css
+SHA1-Digest: gvM60IQqqcFU0Cng2tokl9TrHVc=
+
+Name: assets/www/lib/framework7/jade/bars-toolbar-bottom.jade
+SHA1-Digest: T6PQVHtpalJ6cB93L5xC++jkQck=
+
+Name: assets/www/css/font-awesome/scss/_bordered-pulled.scss
+SHA1-Digest: FktqCiswfNKT9KkUqw/N9kOVA3Q=
+
+Name: assets/www/js/fancybox/source/fancybox_loading.gif
+SHA1-Digest: GnVfslmfOjE8xs/bFN8EP4wUqZw=
+
+Name: assets/www/lib/framework7/css/framework7.material.rtl.css
+SHA1-Digest: jxoq3OQ6Yemoty+Jx+FE2d7Br10=
+
+Name: res/drawable-hdpi-v4/ic_action_previous_item.png
+SHA1-Digest: 22hOl4hxhbk+vXL5yh1q/sikcuo=
+
+Name: assets/www/lib/framework7/jade/bars-sub-navbar.jade
+SHA1-Digest: QQI6gusssiOvHGf/LgQ3xV1SbO4=
+
+Name: assets/www/css/font-awesome/less/screen-reader.less
+SHA1-Digest: cRORMvFw6+dxKDYhD00sSQUVGJk=
+
+Name: assets/www/img/bayb-s.png
+SHA1-Digest: Xtr8vs+X6gz97Nk0BoHSREF1mgQ=
+
+Name: assets/www/img/icon-76.png
+SHA1-Digest: dtX5KSYeHrU/Ce+5ndeEKbNkb2M=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-icons_2
+ e83ff_256x240.png
+SHA1-Digest: CpoLLX25hqY4vfVwg1ICG8LXRr0=
+
+Name: assets/www/js/Date.format.min.js
+SHA1-Digest: hhwyegk4rydU34/nKq9rb47GIXQ=
+
+Name: assets/www/lib/framework7/jade/grid.jade
+SHA1-Digest: iWl2ykdgwbHEh2UQc/leHY1xvyU=
+
+Name: assets/www/fonts/glyphicons-halflings-regular.woff
+SHA1-Digest: J45JqG5jTabyoC87R92dKo8mIQ8=
+
+Name: assets/www/css/font-awesome/scss/_path.scss
+SHA1-Digest: CAFYrrG/bfWeyYsrvtRNph2cnKM=
+
+Name: assets/www/img/none-bg-logo@3x.png
+SHA1-Digest: AdNVF7sJN9bq2eZSuo7QjiVtdeY=
+
+Name: assets/www/lib/framework7/img/i-form-calendar-material.svg
+SHA1-Digest: OSlNaemClpDHWh6a7JY7SfwMVgI=
+
+Name: assets/www/lib/framework7/jade/swiper-3d-cube.jade
+SHA1-Digest: YRCqXWwUOLWHwT7cL/KqWCOQHKc=
+
+Name: res/drawable-mdpi-v4/ic_action_done_light.png
+SHA1-Digest: o2QrR9abttF0wJG2K/Gii8r+Pj4=
+
+Name: assets/www/fonts/icomoon/icomoon.svg
+SHA1-Digest: KjmOWCpvqNxNf2Cm42iQTfC2kKI=
+
+Name: assets/www/css/font-awesome/scss/_icons.scss
+SHA1-Digest: ULQEFRBvmkGr47wTjbCnhzSpjyk=
+
+Name: assets/www/lib/framework7/jade/autocomplete.jade
+SHA1-Digest: sW5hJOBXs5dkgEHNwe2e0+S1Qsk=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_high
+ light-hard_100_f2f5f7_1x100.png
+SHA1-Digest: OXTYj9xPpa23yeMWoXBvkbfuHHs=
+
+Name: assets/www/js/fancybox/source/helpers/jquery.fancybox-buttons.js
+SHA1-Digest: 7pSLRImu3rVIp3yeRdjHxXMv1i0=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-icons_2
+ 694e8_256x240.png
+SHA1-Digest: oR9opD2PotcmzggAVyObGIplnZc=
+
+Name: assets/www/plugins/cordova-plugin-device-orientation/www/Compass
+ Heading.js
+SHA1-Digest: J/bNoDj4utQAU22vndgqQ1DsXPk=
+
+Name: assets/www/lib/framework7/jade/chips.jade
+SHA1-Digest: XhhOPVjyfbihILvizxE1sp1SXT4=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_ffffff_256x240.png
+SHA1-Digest: Fks8pr8aP7vxdPeUOPRC3dg2bUc=
+
+Name: assets/www/img/ic-tansiyon.png
+SHA1-Digest: 6RiU8mkAjOgz66wsZKDiX9aQUWs=
+
+Name: assets/www/js/datepicker/locales/bootstrap-datepicker.tr.min.js
+SHA1-Digest: VTAM9DehcoWHePkep/fcSPolRvw=
+
+Name: assets/www/lib/framework7/jade/swiper.jade
+SHA1-Digest: IDiJUZBW8L4sM7LH5e5uZ/QBoDQ=
+
+Name: assets/www/plugins/cordova-plugin-file/www/fileSystemPaths.js
+SHA1-Digest: j/NURLTBbvK07tkYRTdZQ0V1qlk=
+
+Name: assets/www/js/mdatepicker/dist/css/datepicker.css.map
+SHA1-Digest: YKUgfePWv/q97qgL+VNONWdIk0c=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_diag
+ onals-thick_90_eeeeee_40x40.png
+SHA1-Digest: t1cXaJjN0z9E3KPWaSNA8LtXU5U=
+
+Name: assets/www/js/datetimepicker/datepicker.css
+SHA1-Digest: ZVdtHNfK7DH/Q9M2Pl/Pq7eqCNE=
+
+Name: res/drawable-mdpi-v4/ic_action_discard_dark.png
+SHA1-Digest: z1Bbk3zDgNJfUmabM+vNZZL2fxw=
+
+Name: assets/www/css/font-awesome/scss/_fixed-width.scss
+SHA1-Digest: IkQXyiZsZXhJr7K7y23EVYlP84c=
+
+Name: assets/www/img/none-bg-logo.png
+SHA1-Digest: 7PXVMjLYdmLexOPkd10zhe6qIQM=
+
+Name: assets/www/lib/framework7/img/i-form-url-material.svg
+SHA1-Digest: V8/tJPwe0DeUGaXoduW1Ab96dzE=
+
+Name: assets/www/css/font-awesome/css/font-awesome.css
+SHA1-Digest: TtoYLLzARtv0Sa75fALCMM+ApJQ=
+
+Name: assets/www/js/fancybox/source/helpers/jquery.fancybox-thumbs.js
+SHA1-Digest: 0isWKcsjphgb67cNDPZT/+S4Ncg=
+
+Name: res/drawable-ldpi-v4/screen.png
+SHA1-Digest: RFrOaAcGlqddJteZG6cfMqbB+OA=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.standalone.mi
+ n.css
+SHA1-Digest: DVrlnSnvD25C4B+y4l3Sa4qqsc0=
+
+Name: assets/www/lib/framework7/jade/floating-button-dial.jade
+SHA1-Digest: /1m7khu8h7yKBRyG71iyGIHfANQ=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_ef8c08_256x240.png
+SHA1-Digest: ikiGTVaQLfEnGS2Vcs39xqbqS5w=
+
+Name: assets/www/img/icon@2x.png
+SHA1-Digest: joHbRkMUDnl7spo4jN3/wINRTsg=
+
+Name: assets/www/plugins/cordova-plugin-inappbrowser/www/inappbrowser.
+ js
+SHA1-Digest: GAUbN4vSGdIBfNvSZt/dhJ4TKDM=
+
+Name: assets/www/plugins/cordova-plugin-camera/www/Camera.js
+SHA1-Digest: Q834Hw5plNvr/S2HbiwFpUpvjeo=
+
+Name: assets/www/css/font-awesome/fonts/eski/fontawesome-webfont.woff
+SHA1-Digest: fWXgIn0NfNwXGBGc0qfc4GOPFRw=
+
+Name: assets/www/plugins/cordova-plugin-dialogs/www/notification.js
+SHA1-Digest: sv5LflJ2c3DokHK3YPdrFaRqf/Y=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_diagonals-thick_20_666666_4
+ 0x40.png
+SHA1-Digest: C/Cht8t/AKIKw4yYF8gbsA2nZG8=
+
+Name: assets/www/lib/framework7/jade/swiper-horizontal.jade
+SHA1-Digest: GvKXHP75tfPA4qMVr0gD/W4psVw=
+
+Name: assets/www/lib/framework7/jade/floating-button.jade
+SHA1-Digest: 0E+xwJy8xMX2JsR3U4XWRAdDwzM=
+
+Name: assets/www/js/app_mesaj_gonder.js
+SHA1-Digest: 6S9nXw+s73qVgFZeo0xJqbHiCOo=
+
+Name: res/layout/actionbar_discard_button.xml
+SHA1-Digest: bcKnLMuC2iKwDKYTJqJRx45Yuyk=
+
+Name: assets/www/plugins/cordova-plugin-calendar/www/Calendar.js
+SHA1-Digest: 8AqqPh23xmXVmHDwc71zyPVkAKg=
+
+Name: assets/www/lib/framework7/js/framework7.min.js
+SHA1-Digest: 5B4MO/H/DY2Q2uyNWmkWXDF6GA0=
+
+Name: assets/www/css/bootstrap.css
+SHA1-Digest: XwRKRvYxISsgRpBuK8freL/sKSc=
+
+Name: assets/www/css/font-awesome/less/rotated-flipped.less
+SHA1-Digest: ld5d6QCXFGkkMLBPnNQ4i+j7qPM=
+
+Name: assets/www/plugins/cordova-plugin-network-information/www/networ
+ k.js
+SHA1-Digest: 3Q062uR85FmhK2LFbymeAL/QBfw=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.min.css.map
+SHA1-Digest: KYXSQbLHbzkdXjmcGMFzcZRIHz0=
+
+Name: assets/www/plugins/cordova-plugin-actionsheet/www/ActionSheet.js
+SHA1-Digest: 1rE5cGRosujuGu4IS52H0IJ7Sjc=
+
+Name: assets/www/css/font-awesome/scss/_screen-reader.scss
+SHA1-Digest: LYVjxIj2jnWijVQN2JMB7k7gjJc=
+
+Name: assets/www/lib/framework7/css/framework7.material.css
+SHA1-Digest: nmIKbd53JhTmLdpNCPogZn0BvVY=
+
+Name: res/drawable-mdpi-v4/ic_action_done_dark.png
+SHA1-Digest: avkwoshYVlbnHtetx9GPvFN8ZqE=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.css
+SHA1-Digest: 59/jDjsWACoD+tkcr7iZII+Bqfs=
+
+Name: assets/www/lib/framework7/img/i-form-email-material.svg
+SHA1-Digest: tqndB9i0jGNFNwBHMI+bRjI3UDM=
+
+Name: assets/www/img/bt-eksi@3x.png
+SHA1-Digest: yI0KbK19eSEgjWM/VFucEHcevE0=
+
+Name: AndroidManifest.xml
+SHA1-Digest: qSeff1HolsblRnd8WWnHcTTDVJk=
+
+Name: assets/www/plugins/cordova-plugin-file/www/ProgressEvent.js
+SHA1-Digest: 2Gwnvk3kth7a0zNP4/hYzEPqMJk=
+
+Name: assets/www/img/arka_plan.png
+SHA1-Digest: PNiSMzpxv8k78D5iBaTX3tcdGuo=
+
+Name: assets/www/css/font-awesome/less/font-awesome.less
+SHA1-Digest: ixiWDMfiCjA+IQToaI++Iu80KTY=
+
+Name: assets/www/js/npm.js
+SHA1-Digest: C56DqjGLKygcFjohJG9Xb7KeZA8=
+
+Name: assets/www/lib/framework7/css/framework7.ios.min.css
+SHA1-Digest: 56YUSglTQ8OMLDZ81ax/dFYOSFU=
+
+Name: assets/www/css/font-awesome/less/path.less
+SHA1-Digest: GvtKhJBZYx927SpRnX+xvQrxSAI=
+
+Name: res/xml/config.xml
+SHA1-Digest: nYX0KUhS+HtV94T4Lb9WCD9AXwk=
+
+Name: assets/www/js/fancybox/source/helpers/jquery.fancybox-thumbs.css
+SHA1-Digest: uItYn18aobPYfMfu80woH/dJsa4=
+
+Name: assets/www/js/datepicker/js/bootstrap-datepicker.js
+SHA1-Digest: AS3WEzGFxQdzBa87U0/JlfDyHCE=
+
+Name: assets/www/js/doktor.js
+SHA1-Digest: Hggk230G177nkwemoYBXR9Gc7ck=
+
+Name: assets/www/lib/framework7/jade/index.jade
+SHA1-Digest: 8o1UKqHYW88ZTqB7HYqzS0RArdo=
+
+Name: assets/www/css/bootstrap-theme.css
+SHA1-Digest: QeDTh5a4h0/tQ8HUFXYB/uyD+Ps=
+
+Name: assets/www/img/calendar-icon.png
+SHA1-Digest: 4YdbFboqNYlvzhKlRWweWI1tmnQ=
+
+Name: assets/www/fonts/icomoon/icomoon.woff
+SHA1-Digest: 6fh2rQzzWwnq/mj8AEgcIGhlu0k=
+
+Name: assets/www/plugins/cordova-plugin-device-orientation/www/compass
+ .js
+SHA1-Digest: QLKEaRZJ8zGxKWTdzLUHf0pnPUw=
+
+Name: assets/www/css/font-awesome/less/bordered-pulled.less
+SHA1-Digest: osKSE3sXQGGDrQ/b9IgP1ki5pco=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_glass_100_e4f1fb_1x400.png
+SHA1-Digest: mwrEjj+nLZSoVhvheEH8PJP1SbQ=
+
+Name: assets/www/lib/framework7/jade/bars-hide-on-scroll.jade
+SHA1-Digest: 8yLa23cRXwma/hWjFSsmLtBUovg=
+
+Name: assets/www/css/font-awesome/fonts/fontawesome-webfont.woff2
+SHA1-Digest: l+Q4zFRXFDCYgvvOrb80T8rdzsU=
+
+Name: assets/www/lib/framework7/jade/floating-button-popover.jade
+SHA1-Digest: zXr7oypkzUAgI6bcC2aFS2Mg5yg=
+
+Name: assets/www/lib/framework7/css/framework7.material.colors.min.css
+SHA1-Digest: bSpkpXJiSg5lFBd2YLyFVQaJ0YA=
+
+Name: assets/www/js/uploads/js/plugins/canvas-to-blob.min.js
+SHA1-Digest: Ie4Mt/XC0qHd7RRfyzYmHevakG4=
+
+Name: res/drawable-xhdpi-v4/ic_action_remove.png
+SHA1-Digest: l5JGHVyNioatN5tnVH3EIvs4nRA=
+
+Name: assets/www/js/app_genel.js
+SHA1-Digest: hDBd5rLRi/d48bC5Ut9Sl8QZRZw=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-icons_7
+ 2a7cf_256x240.png
+SHA1-Digest: +p5H/B6yQJBRVBUpILHkb79nbEk=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_glas
+ s_50_3baae3_1x400.png
+SHA1-Digest: a8csujL4pdb9WICZ1KUSSIMaccA=
+
+Name: assets/www/plugins/cordova-plugin-android-permissions/www/permis
+ sions.js
+SHA1-Digest: 0t9EsZh8/duToVcwCqL7Db3NkV8=
+
+Name: assets/www/js/mdatepicker/lib/template/datepicker.hbs
+SHA1-Digest: N5iWlQV72w5sZL41whFFisSZYWo=
+
+Name: res/drawable-hdpi-v4/ic_action_next_item.png
+SHA1-Digest: qB37IvvoMeEjuZF5lSzNL1atssw=
+
+Name: assets/www/css/font-awesome/less/variables.less
+SHA1-Digest: m2WEnCMAmjmdilBDs2lwwm4aPfU=
+
+Name: assets/www/css/font-awesome/less/spinning.less
+SHA1-Digest: cINUssbVIB7f+xeNj4U4sv9tx5A=
+
+Name: fabric/com.crashlytics.sdk.android.crashlytics.properties
+SHA1-Digest: RE4JTHR7FaJuLPC2JFXHYk3odqw=
+
+Name: assets/www/img/logo.svg
+SHA1-Digest: sTP5hfyIfvLRfOsv46DHm8Z/I/8=
+
+Name: assets/www/js/fancybox/lib/jquery.mousewheel-3.0.6.pack.js
+SHA1-Digest: XW8iTjCA/UBm+O9cY9P0Z+nSnmY=
+
+Name: assets/www/lib/framework7/img/i-f7-ios.png
+SHA1-Digest: C/Il1kVdoOkTZb1VH8T/bX+XFBM=
+
+Name: assets/www/cordova.js
+SHA1-Digest: QKGXEG0iC3u5NywsIh8kndmcf3Y=
+
+Name: res/drawable-hdpi-v4/icon.png
+SHA1-Digest: 6sHuAJBpR15ifotkm8XhznB1HyA=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: 7xO+KSa0ec0382h/VHfu99eSPII=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/jquery-ui.min.css
+SHA1-Digest: gUE7ia+eYNfj08oD4lYetcap1Ms=
+
+Name: assets/www/lib/framework7/jade/progressbar.jade
+SHA1-Digest: 3tVpi+HaDHTQpvyYWZGlu0SbTdc=
+
+Name: assets/www/plugins/cordova-plugin-file/www/FileEntry.js
+SHA1-Digest: jc1dHGyJjQHs032+iYC2S6BT0L0=
+
+Name: assets/www/lib/framework7/jade/popover.jade
+SHA1-Digest: mG+btLIgw5p4Ah39IMBnO0YUKaE=
+
+Name: assets/www/js/fancybox/source/fancybox_overlay.png
+SHA1-Digest: s6TuZFuklPUoQO+EEgFboPRl2+A=
+
+Name: assets/www/css/font-awesome/scss/_variables.scss
+SHA1-Digest: jxbyPiW4zhuO9aIPPZzPgJlC5qw=
+
+Name: assets/www/js/fancybox/source/helpers/jquery.fancybox-media.js
+SHA1-Digest: UROaTHlXPTcqNH7wGkkyIqHq8Qo=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_glas
+ s_100_e4f1fb_1x400.png
+SHA1-Digest: vmw+k/JdCirW0KBOPkuRqKD86Ic=
+
+Name: assets/www/js/mdatepicker/lib/template/container.hbs
+SHA1-Digest: aB+iX2ervYIWrEgC8iBbZ9Selyg=
+
+Name: assets/www/lib/framework7/css/framework7.ios.rtl.min.css
+SHA1-Digest: fmk2Q9NbAStUyyvOAkVYn065NGM=
+
+Name: assets/www/plugins/cordova-plugin-splashscreen/www/splashscreen.
+ js
+SHA1-Digest: fKIYxVDf1czXPGLlHsz4mp8KRTE=
+
+Name: assets/www/lib/framework7/jade/forms-elements.jade
+SHA1-Digest: ECBq7KhGk9KjOvvc1hjLKDxJH0A=
+
+Name: assets/www/css/font-awesome/less/core.less
+SHA1-Digest: Gjc1IoZhm3idFRoG60t1UeTBqqI=
+
+Name: assets/www/plugins/cordova-plugin-device/www/device.js
+SHA1-Digest: E8xYquCeYiCm95pFVOJ1x8Db7L0=
+
+Name: assets/www/js/datetimepicker/bootstrap-datetimepicker.min.js
+SHA1-Digest: zmWk+X9B2I+j3jtEE4pz2bUViIM=
+
+Name: res/drawable-xhdpi-v4/ic_action_done_dark.png
+SHA1-Digest: q8Wdw4VtUWgyMZHvzafRrdm7Fck=
+
+Name: assets/www/lib/framework7/css/gebex.css
+SHA1-Digest: wbgvaFJNWvNOeeve0f6zeVqfasc=
+
+Name: assets/www/img/baby-silhouette-clip-art-at-clker-com-vector-clip
+ -art-online-Rd16Pg-clipart@3x.png
+SHA1-Digest: 5uORhy/AToCmAsgt0QXcw95znaI=
+
+Name: res/drawable-mdpi-v4/ic_action_discard_light.png
+SHA1-Digest: 72Vhr0n1SsuZVHaRsnA2R4OjJiQ=
+
+Name: assets/www/lib/framework7/jade/swiper-space-between.jade
+SHA1-Digest: bLUKE3LL4XxMeRebSymNqDKWIbc=
+
+Name: assets/www/lib/framework7/jade/forms-storage.jade
+SHA1-Digest: AJEjD3+jAAabIIl9wMP226JLnys=
+
+Name: assets/www/css/font-awesome/scss/_core.scss
+SHA1-Digest: VaFKNCZ+3EAbguXuQdi9hPu12j8=
+
+Name: assets/www/js/fancybox/lib/jquery-1.10.1.min.js
+SHA1-Digest: +4YeZw3nH1SssLljYb/NshQU30U=
+
+Name: assets/www/css/bootstrap.min.css.map
+SHA1-Digest: 4NeyveVaC6wbZYpQfoykkaZyngY=
+
+Name: assets/www/lib/framework7/jade/swiper-custom.jade
+SHA1-Digest: Xpwlq+xSDXkdYcMv5OpuV9vlS7o=
+
+Name: assets/www/lib/framework7/css/framework7.material.colors.css
+SHA1-Digest: I7O/BefwiXRYoLCvknPOAGAUp6s=
+
+Name: res/drawable-hdpi-v4/loading_icon.png
+SHA1-Digest: uSY00NkxqX3Wh9OSr/8afnOtzOU=
+
+Name: assets/www/js/uploads/js/plugins/purify.min.js
+SHA1-Digest: vNdFui4zXru9pLopM254TU2XDxQ=
+
+Name: res/layout/actionbar_custom_view_done_discard.xml
+SHA1-Digest: sRBsry/GKb3N5h2jBIoZjoxg8ok=
+
+Name: assets/www/plugins/cordova-plugin-file/www/FileSystem.js
+SHA1-Digest: askj9jTCMr2LKN8Wmqh4wgirRwg=
+
+Name: assets/www/js/jquery-ui/jquery-ui.min.js
+SHA1-Digest: pPXxS1e7JyB/CteA+eYVJX8vnjI=
+
+Name: assets/www/lib/framework7/jade/bars-sub-navbar-title.jade
+SHA1-Digest: SY4ouaE7oo8FWqCYBYP8p+k8fSM=
+
+Name: assets/www/img/footer_logo.png
+SHA1-Digest: sAicin1OVtZwJiSJSl5Uvqo+W3M=
+
+Name: assets/www/js/mdatepicker/lib/js/events.js
+SHA1-Digest: mchUncF49U1526hgRDhJwwCJcJo=
+
+Name: assets/www/plugins/cordova-plugin-whitelist/whitelist.js
+SHA1-Digest: 4IjQn3aTBjeiCGudUHzxyiC/XhY=
+
+Name: assets/www/js/fullcalendar-2.9.1/fullcalendar.min.js
+SHA1-Digest: QIAcBwc5qAhGMdeX7aRG0T9pTis=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_glass_100_d7ebf9_1x400.png
+SHA1-Digest: AqGQYxPaYPavaeb3t/N2QgtY6Fk=
+
+Name: assets/www/img/ic-kilo.png
+SHA1-Digest: kH0CfjAqOGh4C2zxeKi50FMo7AA=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/moment.min.js
+SHA1-Digest: BUh6FqXXJ7crBZUZTqG9Spk8YUs=
+
+Name: assets/www/js/fullcalendar-2.9.1/gcal.js
+SHA1-Digest: /xMvQcqjRJ0PXaXSyEcqdLifff8=
+
+Name: assets/www/lib/framework7/img/i-form-toggle-material.svg
+SHA1-Digest: ick5Bxqge6Fa9S4hFe3aPvtbQkk=
+
+Name: assets/www/lib/framework7/jade/sortable-list.jade
+SHA1-Digest: pMl2JH55ujmM/dpYDZsxPvhKSRY=
+
+Name: assets/www/js/fancybox/lib/jquery-1.9.0.min.js
+SHA1-Digest: Z3tfOSqh+d4mYXlTvGEEVTpakEM=
+
+Name: assets/www/lib/framework7/jade/messages.jade
+SHA1-Digest: yMhEKo05+XRQKFh9fLkcEwVZkic=
+
+Name: assets/www/plugins/cordova-plugin-file/www/Flags.js
+SHA1-Digest: 9RTHVRQ4Ap2nDKlOmUkNyS0JSwY=
+
+Name: assets/www/img/sperm@3x.png
+SHA1-Digest: RM22FIuAJyFFOh4h8eRsAxPKkSI=
+
+Name: assets/www/plugins/cordova-plugin-file-transfer/www/FileTransfer
+ .js
+SHA1-Digest: bm83ZmYSWQAMC9JSzWGA58rOPf4=
+
+Name: assets/www/js/fullcalendar-2.9.1/fullcalendar.print.css
+SHA1-Digest: idI2qyPB0PDgULl5rwiSswEfWy4=
+
+Name: assets/www/plugins/cordova-plugin-camera/www/CameraPopoverOption
+ s.js
+SHA1-Digest: jInlsdkzLQBYNJ3q4UM7ap3XvQw=
+
+Name: assets/www/lib/framework7/img/i-f7-material.png
+SHA1-Digest: FEa8p4aVtbRdNIrHHMvFqquMn7A=
+
+Name: assets/www/index.html
+SHA1-Digest: zn5hqZiYGerpxfEncIBaVQTE2/8=
+
+Name: assets/www/css/font-awesome/fonts/eski/fontawesome-webfont.eot
+SHA1-Digest: AYOXkFbwuHYWzZnVxUpI87dx7uY=
+
+Name: assets/www/js/jquery.min.js
+SHA1-Digest: T74FY5F9b2KJ5OG0oKh1jk5Dvak=
+
+Name: res/drawable/arama_border.xml
+SHA1-Digest: Wzlbfo6RFnDrXrm3NOCJdVdMgrw=
+
+Name: assets/www/plugins/cordova-plugin-network-information/www/Connec
+ tion.js
+SHA1-Digest: J4k9NspQV/btRfMDx82KH0Nh2Cw=
+
+Name: assets/www/plugins/cordova-plugin-file/www/fileSystems-roots.js
+SHA1-Digest: TYYHYDQ8AKmpiA51BCY9SWSC5Bo=
+
+Name: assets/www/lib/framework7/jade/login-screen-embedded.jade
+SHA1-Digest: l9nfQtfVdgeKxImp1F0GKbb6UUw=
+
+Name: assets/www/img/bayb-s@3x.png
+SHA1-Digest: HxLTdTMTt66el7ans/pEuJf8Xz4=
+
+Name: assets/www/img/hasta_ekle.png
+SHA1-Digest: a24+6uKlOVubNvJAGQCKTR3Q1NY=
+
+Name: assets/www/css/font-awesome/fonts/fontawesome-webfont.svg
+SHA1-Digest: wFIicruu8qyz00GRJ1TW6i0Oz8A=
+
+Name: assets/www/img/none-bg-logo@2x.png
+SHA1-Digest: ork4CV+qhBYhLm0wACBvCcqG/v4=
+
+Name: assets/www/plugins/cordova-plugin-file/www/LocalFileSystem.js
+SHA1-Digest: p4Z5QNoVpvqH3bOyyQxMydyKI4Y=
+
+Name: assets/www/img/photo_galeri.png
+SHA1-Digest: 86eSbPUN8IaFeRN6vXaIyguMu8E=
+
+Name: assets/www/lib/framework7/jade/modals.jade
+SHA1-Digest: +YaGY2H5UHS0+aeszr4mvQW5X2A=
+
+Name: assets/www/lib/framework7/img/i-form-settings-ios.svg
+SHA1-Digest: SjA/KyXugtcN0OZ3Yl64NZEFZuU=
+
+Name: assets/www/lib/framework7/img/i-form-settings-material.svg
+SHA1-Digest: gdQll0yyOQ876+LhSFO23UyXOnE=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_glass_65_3baae3_1x400.png
+SHA1-Digest: sj6+xWtIsIktNXd1H/FRRTCsyLA=
+
+Name: assets/www/lib/framework7/jade/tabs-animated.jade
+SHA1-Digest: 5KYA3IU3b7qbGw+wwt8GX+3ZYFQ=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_ffd27a_256x240.png
+SHA1-Digest: vUpnm/rUIZwCZmdXbfD6Rh4a6c4=
+
+Name: res/drawable-mdpi-v4/ic_action_next_item.png
+SHA1-Digest: I11kR9J8D1ym6/6IDHX2g/nVzNc=
+
+Name: assets/www/plugins/cordova-plugin-file/www/FileUploadResult.js
+SHA1-Digest: 3g9Egv7qqt2NKjH8I8sm4wlNUmA=
+
+Name: assets/www/img/bt-eksi.png
+SHA1-Digest: DgWLX40nDtRD2ADJT8qFxqdJudQ=
+
+Name: assets/www/lib/framework7/jade/swiper-multiple.jade
+SHA1-Digest: VJq18ed+/DUVA69UkJvD0MLb81M=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_2694e8_256x240.png
+SHA1-Digest: 6RG0IhGYzclErkEy+DCYzbD+VF4=
+
+Name: assets/www/lib/framework7/img/i-form-tel-material.svg
+SHA1-Digest: NRGqH47vUfQleVcNO/QZ/G5HIC4=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-bg_glas
+ s_80_d7ebf9_1x400.png
+SHA1-Digest: BHicNKL0pRzXSU5Elh6my/svNBk=
+
+Name: assets/www/lib/framework7/jade/forms-selects.jade
+SHA1-Digest: i2O1GJ+j18GV+6K2oJjwxGr0LlI=
+
+Name: assets/www/css/font-awesome/scss/_animated.scss
+SHA1-Digest: ja8Ymy+KQESVuEJLb9G6Yw3Rwtw=
+
+Name: assets/www/lib/framework7/jade/core-features.jade
+SHA1-Digest: 8v3+fNQ1M+KY++Y1lH6aCIg/+EE=
+
+Name: assets/www/css/font-awesome/less/stacked.less
+SHA1-Digest: 8EQHe8i+GpicJFJU6B6whNUtKac=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_222222_256x240.png
+SHA1-Digest: Y2YAS2z+XdssTU0NxqQ9j+UEVA0=
+
+Name: assets/www/lib/framework7/jade/forms.jade
+SHA1-Digest: J7Zz5t6AH9YUinwNpYpbXTlDs14=
+
+Name: assets/www/lib/framework7/jade/bars-tabbar.jade
+SHA1-Digest: Xd/9KZockaU0cRtH2I4LQaN9VoU=
+
+Name: res/drawable-mdpi-v4/icon.png
+SHA1-Digest: 1z/Q8aOTpYETOWYKzeUbWlyZGLE=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_2e83ff_256x240.png
+SHA1-Digest: TS4dfcLgYvEd8BRnWmmlKApeKtk=
+
+Name: assets/www/cordova-js-src/exec.js
+SHA1-Digest: zC0fBe0s/SpGce1vXhhq+pTqaOU=
+
+Name: assets/www/lib/framework7/img/i-form-comment-ios.svg
+SHA1-Digest: BJe3EereNqcUNQbmGS/3oS5VpnE=
+
+Name: res/drawable-xxhdpi-v4/ic_action_previous_item.png
+SHA1-Digest: O6f3A1T4xOSQqVUldAFPWs1Ax2I=
+
+Name: assets/www/js/bootstrap.min.js
+SHA1-Digest: j7ipMZBVJT0IXt/Du3LSD2FOxwk=
+
+Name: assets/www/cordova-js-src/platform.js
+SHA1-Digest: /mJ5H2qTR9Bi2LjUspEVgxlBB+g=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_glass_100_f6f6f6_1x400.png
+SHA1-Digest: F4WX8MMLTt6lNxtA5UFR+qbLnYU=
+
+Name: assets/www/img/bt-arti@2x.png
+SHA1-Digest: Pt/Nj2BF9oOmn6VEdnWFsYzOldk=
+
+Name: assets/www/lib/framework7/js/framework7.min.js.map
+SHA1-Digest: fzp5Sz2eLyVXFDS1GmpToB292Zk=
+
+Name: assets/www/plugins/cordova-plugin-file-transfer/www/FileTransfer
+ Error.js
+SHA1-Digest: 6xD6cYs5nl6hg/qe2wF4y0A6R+k=
+
+Name: assets/www/lib/framework7/img/i-form-toggle-ios.svg
+SHA1-Digest: 5GcHJqagk5XvQMPj2JNFw7bYNq4=
+
+Name: assets/www/js/fullcalendar-2.9.1/fullcalendar.min.css
+SHA1-Digest: LE//CrNNXGUXzjP9EDfhBK83eBo=
+
+Name: assets/www/css/style.css
+SHA1-Digest: DlW+x5oZlxARYlfXoint1iCgof8=
+
+Name: assets/www/plugins/cordova-plugin-globalization/www/Globalizatio
+ nError.js
+SHA1-Digest: hyH1D58u+nt8NSn6hFfcOG9MtKY=
+
+Name: assets/www/js/datepicker/js/bootstrap-datepicker.min.js
+SHA1-Digest: XO9bxomvbkl0nUZKHSHbS0QTdog=
+
+Name: assets/www/css/app.css
+SHA1-Digest: KLbmJhfWrgvIC7JMWtbj267b/Ds=
+
+Name: assets/crashlytics-build.properties
+SHA1-Digest: gG3P9lMqo5lF3GxZo80I3vkJDlg=
+
+Name: res/drawable-land-xxhdpi-v4/screen.png
+SHA1-Digest: fhOuym3CE/ebCDQe7HbX5NPJeQ0=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker3.css.map
+SHA1-Digest: ubWu0/7IgdpDMB/L8eHDq46zyNs=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/animated-o
+ verlay.gif
+SHA1-Digest: Fv0wSwUR60eSVF/xKlPJwZ+Y/fc=
+
+Name: assets/www/img/mesajlar.png
+SHA1-Digest: bST/G4Z74HDNyAeDP9PrJFdUesw=
+
+Name: assets/www/lib/framework7/jade/media-lists.jade
+SHA1-Digest: FXi573kcJ2uBqnClYOsG2X1Dauo=
+
+Name: assets/www/js/fullcalendar-2.9.1/LICENSE.txt
+SHA1-Digest: QM02Nvbga6lHgJVyVZ0moJTnxUs=
+
+Name: assets/www/css/font-awesome/fonts/fontawesome-webfont.ttf
+SHA1-Digest: YdjZZ4B+8SWY2BWC+pW59gDD7gE=
+
+Name: assets/www/lib/framework7/css/framework7.ios.colors.min.css
+SHA1-Digest: fBtnb9H3wg0QfkNBk7HfeWqMjcM=
+
+Name: assets/www/js/bootstrap-checkbox-1.4.0/bootstrap-checkbox.js
+SHA1-Digest: GXDasRJHpdlPWunAthKYyRkApSU=
+
+Name: assets/www/lib/framework7/jade/swiper-nested.jade
+SHA1-Digest: yWi5fGA2w1hLOd7SecsHj4CQ6f0=
+
+Name: assets/www/lib/framework7/jade/swiper-fade.jade
+SHA1-Digest: aU+xSkUPD0rN8oFY3eJBGj/YM7M=
+
+Name: assets/www/lib/framework7/jade/forms-buttons.jade
+SHA1-Digest: 23e6YK6w7dGQZkWcZsCAzYero/k=
+
+Name: assets/www/css/font-awesome/scss/_rotated-flipped.scss
+SHA1-Digest: ygigrz2mPC8qfTwnqHR2N3RMx4U=
+
+Name: assets/www/css/modalboxgaleri.css
+SHA1-Digest: C+RQJvbu+91eOUTSw6fF6C0aa4k=
+
+Name: assets/www/js/my-app.js
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_flat_10_000000_40x100.png
+SHA1-Digest: UPiFhKxif58xxNBgLMOhERXhcQM=
+
+Name: assets/www/js/jquery-ui/jquery-ui.min.css
+SHA1-Digest: YGbSIB7TfWW/TVpCCrWyRrDb9KE=
+
+Name: assets/www/css/font-awesome/fonts/FontAwesome.otf
+SHA1-Digest: GyLxf9w4Bw3lDm0as6Mtpxqi2Bk=
+
+Name: assets/www/fonts/glyphicons-halflings-regular.woff2
+SHA1-Digest: yjW2l9mcrk0bYPLWD803dxmH6wc=
+
+Name: res/drawable-hdpi-v4/image_bg.9.png
+SHA1-Digest: kKzK8KyJ6l78o/YWGeIZWKkRXKM=
+
+Name: assets/www/lib/framework7/jade/floating-button-static.jade
+SHA1-Digest: 9rSVis5+rtXKU5HI0t2LwdWNxwQ=
+
+Name: assets/www/cordova_plugins.js
+SHA1-Digest: LVZYOhl4k1KoZ4ur3p8KUAvy9bo=
+
+Name: fabric/com.crashlytics.sdk.android.crashlytics-core.properties
+SHA1-Digest: e3WF21zBVK44qcWQ0YRKhaiEyMI=
+
+Name: res/drawable-xhdpi-v4/ic_action_done_light.png
+SHA1-Digest: e9VjJvxk7keO7Y+cxvRhw1JLvgI=
+
+Name: assets/www/plugins/cordova-plugin-file/www/FileError.js
+SHA1-Digest: MC6qAYkTrpLG4uLJ5lw0rPsD3cE=
+
+Name: assets/www/js/uploads/js/plugins/purify.js
+SHA1-Digest: LgQei8h9VbN4ZW3ECJ43mOWV/ko=
+
+Name: res/drawable-xhdpi-v4/ic_action_next_item.png
+SHA1-Digest: NR4QrPwnbh+SEbVIapOw4Qetu0E=
+
+Name: assets/www/lib/framework7/css/framework7.material.rtl.min.css
+SHA1-Digest: yHp/SPubdXswdoL7NQ1qQ0V68z4=
+
+Name: assets/www/css/font-awesome/fonts/fontawesome-webfont.woff
+SHA1-Digest: bX5qX8gCsTaU2IIPwBOAN8CXfS4=
+
+Name: assets/www/js/fullcalendar-2.9.1/lib/cupertino/images/ui-icons_3
+ d80b3_256x240.png
+SHA1-Digest: pot+cgdLcUkFTkXCNlO833/pBBQ=
+
+Name: assets/www/lib/framework7/jade/swiper-3d-flip.jade
+SHA1-Digest: YMKMTr9McDKJpH6qCMl1FD+noqU=
+
+Name: assets/www/js/uploads/js/fileinput.min.js
+SHA1-Digest: l7LeNmNWdwmI22B1lDtWYtrv9BY=
+
+Name: assets/www/lib/framework7/jade/photo-browser.jade
+SHA1-Digest: ml4C9vWGh6/BZTHJJGxnwRGXTf8=
+
+Name: assets/www/img/tekme_sayaci.png
+SHA1-Digest: SOC7yQviZvKMnj30VQwmklpP00Q=
+
+Name: assets/www/lib/framework7/jade/swiper-pagination-progress.jade
+SHA1-Digest: X+/GbirS490+weBD3zUSXMorVuM=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_gloss-wave_35_deedf7_500x10
+ 0_old.png
+SHA1-Digest: ltVgjQfpvkNTe5qxibu0/n9Cpeg=
+
+Name: assets/www/css/font-awesome/scss/_spinning.scss
+SHA1-Digest: FRIl4tCIk4Haw9VoNQz2U4o1S8g=
+
+Name: assets/www/js/modalboxgaleri.js
+SHA1-Digest: yAw9imygeCz+80MRF73w/zCWKs8=
+
+Name: assets/www/js/fancybox/source/fancybox_sprite.png
+SHA1-Digest: F98Z+XYo53vgnDUr8nQl+uokglE=
+
+Name: assets/www/lib/framework7/jade/swiper-scrollbar.jade
+SHA1-Digest: 1+YAmiqt5YmwKkyIFpAC06heesg=
+
+Name: res/drawable-xhdpi-v4/ic_action_discard_light.png
+SHA1-Digest: 7E8WJpNGgvUJSWyed+/sH0EKO+0=
+
+Name: assets/www/js/fancybox/source/jquery.fancybox.pack.js
+SHA1-Digest: rmMYrrYq1M56fppM2s2T/7AE8Ps=
+
+Name: assets/www/js/uploads/css/fileinput.css
+SHA1-Digest: kQHzSOUrSSsiW5ux4WkY2ERamkw=
+
+Name: assets/www/lib/framework7/jade/notifications.jade
+SHA1-Digest: g6KOGrdnKHd5xYLtnu9kKsyuVrw=
+
+Name: assets/www/lib/framework7/img/i-form-comment-material.svg
+SHA1-Digest: xCki7etQ1aUcL3E6Y/ePLXcmLf4=
+
+Name: assets/www/lib/framework7/jade/cards.jade
+SHA1-Digest: c0b8SEZTsMmbnnRpSKr/ctgF1ZU=
+
+Name: assets/www/js/jquery-ui/images/ui-icons_72a7cf_256x240.png
+SHA1-Digest: bbzf0v+c5yhzGPgw0NIO62UTJOM=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_diagonals-thick_18_b81900_4
+ 0x40.png
+SHA1-Digest: fTTE5tkgy/Nx79pSI3O9Kez/000=
+
+Name: assets/www/lib/framework7/jade/bars-tabbar-labels.jade
+SHA1-Digest: fcD8fYa1AXqJCiBQYGuWoikpRs4=
+
+Name: assets/www/js/fancybox/source/fancybox_loading@2x.gif
+SHA1-Digest: JzsSNJakK6RcNBatsCfNmXRQWLA=
+
+Name: assets/www/lib/framework7/jade/bars-tabbar-scrollable.jade
+SHA1-Digest: DwY435P+93OM5EsN3up2cUYOL44=
+
+Name: assets/www/js/jquery-ui/images/ui-bg_glass_100_fdf5ce_1x400.png
+SHA1-Digest: 5suiKOqNknhHr/jZqVoj15iEZxg=
+
+Name: assets/www/js/datepicker/css/bootstrap-datepicker.css.map
+SHA1-Digest: AjOf45SBq/yYmRfTsU8npioHVwQ=
+
+Name: assets/www/lib/framework7/jade/picker.jade
+SHA1-Digest: IKCMcpDVPW4DNrhWNdUUWDX4XOo=
+
+Name: res/drawable-hdpi-v4/ic_action_remove.png
+SHA1-Digest: fJ8PTsrpYrWc6H7e3ctCsDSiaAY=
+
+Name: classes.dex
+SHA1-Digest: kbZE/x6h4F7LBWA5VpUyNZ6QmVY=
+
+Name: assets/www/js/fullcalendar-2.9.1/fullcalendar.js
+SHA1-Digest: C6DFQ6+G7ecFZ9CuCRJZsW2FJlY=
+
+Name: assets/www/css/font-awesome/less/icons.less
+SHA1-Digest: ZtoXhTnu7TllB602ut69aorTWCc=
+
